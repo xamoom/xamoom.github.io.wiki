@@ -60,7 +60,7 @@ Each Content item contains its name, as specified in xamoom, its content_id, whi
 }
 ```
 
-Example
+### Example
 Query the first page, containing max 5 items, of Content items having an name that contains "foo".
 
 `curl -X POST -d "{page_size:5,ft_query:foo}" -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/content_query`
@@ -115,4 +115,7 @@ Each Content item contains its name, as specified in xamoom, its content_id, whi
 
 ```
 
-curl -X POST -d "{'content_id':'abccontentid','language':'de'}" -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/get_content_by_content_id
+### Example
+Get a Content item by id in english.
+
+`curl -X POST -d "{'content_id':'abccontentid','language':'en'}" -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/get_content_by_content_id`
