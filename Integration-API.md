@@ -12,7 +12,7 @@ Demo:
 All methods of this API require a valid API key bound to an active system, either on production or demo environment. The API key has to send in ** Authentication ** HTTP Header as plain text.
 
 ## Example
-`curl -X POST -d "{page_size:10}" -H "Content-Type: application/json" -H "Authorization:**YOUR-API-KEY**" https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/content_query `
+curl -X POST -d "{page_size:10}" -H "Content-Type: application/json" -H "Authorization:**YOUR-API-KEY**" https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/content_query
 
 
 # Methods
