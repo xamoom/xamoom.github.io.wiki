@@ -29,8 +29,9 @@ page_size - Integer (optional, defaults to 10)
 sort_direction - String (optional)
 Either ASC or DESC
 
-Response
+### Response
 The response of this method is a JSON Object containing an Array of Content objects containing only their basic information as well as an indicator if there are more pages to load for this query and also the cursor id to get the next page of results.
+Each Content item contains its name, as specified in xamoom, its content_id, which is needed to retrieve the full content and a list of languages this content contains.
 
 ```json
 {
@@ -52,9 +53,20 @@ The response of this method is a JSON Object containing an Array of Content obje
    "content_id": "xyzcontentid",
    "name": "Content Two",
    "kind": "xamoomIntegrationApi#integrationItem"
-  }, ...
+  }
  ],
  "kind": "xamoomIntegrationApi#integration",
  "etag": "\"-Sz0z2JF6SOMAw484RyLf2SetjQ/t7hswK9yjMN1n0XYulTMsfss9hM\""
 }
 ```
+
+Example
+Query the first page, containing max 5 items, of Content items having an name that contains "foo".
+
+`curl -X POST -d "{page_size:5,ft_query:foo}" -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/content_query`
+
+Query the next page of the same query using the cursor that we got in the last response. It is important that you use exactly the same paramters than you used for the first page and just add the cursor parameter.
+
+`curl -X POST -d "{page_size:5,ft_query:foo,cursor:278843dd45d34b6f806a861f15ff4c4f}" -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/content_query`
+
+To get the next page just replace the cursor id with the one you got from the second response and so as long as has_more in the response is "True".
