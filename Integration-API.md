@@ -120,4 +120,5 @@ The response of this method is a JSON Object containing an Array of Content obje
  "has_more": "True",
  "kind": "xamoomIntegrationApi#integration",
  "etag": "\"-Sz0z2JF6SOMAw484RyLf2SetjQ/t7hswK9yjMN1n0XYulTMsfss9hM\""
-}```
+}
+```
