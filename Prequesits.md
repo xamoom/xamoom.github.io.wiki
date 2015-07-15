@@ -1,4 +1,4 @@
-#A xamoom system
+#xamoom system
 There are two ways how you can get access to a xamoom system.
 ## 1. You are a customer of xamoom
 If you already have access to a xamoom system and can login using your credentials on [xamoom.net](http://xamoom.net), but haven't received an API key, please [contact us](mailto:support@xamoom.com) to receive your personal API key.
