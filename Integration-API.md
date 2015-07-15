@@ -32,7 +32,8 @@ Either ASC or DESC
 Response
 The response of this method is a JSON Object containing an Array of Content objects containing only their basic information as well as an indicator if there are more pages to load for this query and also the cursor id to get the next page of results.
 
-```json{
+```json
+{
  "cursor": "278843dd45d34b6f806a861f15ff4c4f",
  "items": [
   {
