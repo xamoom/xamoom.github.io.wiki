@@ -1,3 +1,5 @@
+* [Wiki Home](https://github.com/xamoom/xamoom.github.io/wiki)
+
 # Before you Start
 * [Core Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Core-Concepts)
 * [Prequesits](https://github.com/xamoom/xamoom.github.io/wiki/Prequesits)
