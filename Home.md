@@ -11,4 +11,4 @@ Before starting to develop you own solution based on xamoom, you should ensure t
 
 ## Available APIs
 [Integration API](https://github.com/xamoom/xamoom.github.io/wiki/Integration-API)
-The Integration API can be used to integrate content managed in xamoom into other Content Management Systems, Websites or even Apps.
+This API can be used to integrate content managed in xamoom into other Content Management Systems, Websites or even Apps.
