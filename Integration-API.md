@@ -34,90 +34,26 @@ The response of this method is a JSON Object containing an Array of Content obje
 
 ```json
 {
+ "has_more": "True",
  "cursor": "278843dd45d34b6f806a861f15ff4c4f",
  "items": [
   {
    "languages": [
     "de"
    ],
-   "content_id": "2c54a044f54b4b488b9aec2a10ba3f37",
-   "name": "70 | Peter Kimeswenger",
+   "content_id": "abccontentid",
+   "name": "Content One",
    "kind": "xamoomIntegrationApi#integrationItem"
   },
   {
    "languages": [
     "de"
    ],
-   "content_id": "e3dee36909dc47f4b47d3dd8da44b884",
-   "name": "71 | The Talltones",
+   "content_id": "xyzcontentid",
+   "name": "Content Two",
    "kind": "xamoomIntegrationApi#integrationItem"
-  },
-  {
-   "languages": [
-    "de"
-   ],
-   "content_id": "a9f86bad15ce4150b29f9c0b8853cf5e",
-   "name": "72 | Tijana Pajić",
-   "kind": "xamoomIntegrationApi#integrationItem"
-  },
-  {
-   "languages": [
-    "de"
-   ],
-   "content_id": "a3911e54085c427d95e1243844bd6aa3",
-   "name": "73 | Miriam H. Auer",
-   "kind": "xamoomIntegrationApi#integrationItem"
-  },
-  {
-   "languages": [
-    "de"
-   ],
-   "content_id": "e2fded985b524081a00f4a3b9a6707db",
-   "name": "74 | Ulrike Motschiunig",
-   "kind": "xamoomIntegrationApi#integrationItem"
-  },
-  {
-   "languages": [
-    "de"
-   ],
-   "content_id": "5b57d4e1d9174d8497e5791131a36675",
-   "name": "75 | Gertraud Klemm",
-   "kind": "xamoomIntegrationApi#integrationItem"
-  },
-  {
-   "languages": [
-    "de"
-   ],
-   "content_id": "fbe96497223d4b33ad3b1e2cf7623e17",
-   "name": "76 | Andrea Latritsch-Karlbauer",
-   "kind": "xamoomIntegrationApi#integrationItem"
-  },
-  {
-   "languages": [
-    "de"
-   ],
-   "content_id": "4541f484cd754b7a93a66278c541810e",
-   "name": "77 | Tex Rubinowitz",
-   "kind": "xamoomIntegrationApi#integrationItem"
-  },
-  {
-   "languages": [
-    "de"
-   ],
-   "content_id": "a393d1f2bf7f406797bbd01577eecf18",
-   "name": "78 | Thomas Goschat & Die Wiege der Menschheit",
-   "kind": "xamoomIntegrationApi#integrationItem"
-  },
-  {
-   "languages": [
-    "de"
-   ],
-   "content_id": "833af9bbd4c446308389ca00aff04fec",
-   "name": "79 | Andrea Nagele",
-   "kind": "xamoomIntegrationApi#integrationItem"
-  }
+  }, ...
  ],
- "has_more": "True",
  "kind": "xamoomIntegrationApi#integration",
  "etag": "\"-Sz0z2JF6SOMAw484RyLf2SetjQ/t7hswK9yjMN1n0XYulTMsfss9hM\""
 }
