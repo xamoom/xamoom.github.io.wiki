@@ -21,13 +21,13 @@ HTTP Method: POST
 Path: content_query
 
 ### Parameters
-ft_query - String (optional)
-A full text search query to search for certain Content items by name.
-cursor - String (optional)
-The cursor of the current result page. Leave empty for a new search to get page number one.
-page_size - Integer (optional, defaults to 10)
-sort_direction - String (optional)
-Either ASC or DESC
+**ft_query** - _String (optional)_ - A full text search query to search for certain Content items by name.
+
+**cursor** - _String (optional)_ - The cursor of the current result page. Leave empty for a new search to get page number one.
+
+**page_size** - _Integer (optional, defaults to 10)_
+
+**sort_direction** - _String (optional)_ - Either ASC or DESC
 
 ### Response
 The response of this method is a JSON Object containing an Array of Content objects containing only their basic information as well as an indicator if there are more pages to load for this query and also the cursor id to get the next page of results.
