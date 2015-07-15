@@ -80,8 +80,7 @@ Path: get_content_by_content_id
 **language** - _String_ - The desired language as two-letter shortcode. (examples: de, en, ...)
 
 ### Response
-The response of this method is a JSON Object containing an Array of Content objects containing only their basic information as well as an indicator if there are more pages to load for this query and also the cursor id to get the next page of results.
-Each Content item contains its name, as specified in xamoom, its content_id, which is needed to retrieve the full content and a list of languages this content contains.
+The response of this method is a JSON Object containing an Array of ContentBlock objects as well as the title, the description and also the path to the content's cover image, if specified. Beside that the response objects also contains a system_style object which is used to transfer all styling options the system admin has set. Colors are transfered as HEX-Codes icons as base64 encoded strings.
 
 ```json
 {
@@ -119,3 +118,7 @@ Each Content item contains its name, as specified in xamoom, its content_id, whi
 Get a Content item by id in english.
 
 `curl -X POST -d "{'content_id':'abccontentid','language':'en'}" -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/get_content_by_content_id`
+
+### Content Block Types
+Every ContentBlock has a property content_block_type which contains a number. This is used to identify what kind of content block this is and which properties they can contain. Note, that properties that are not set are also not part of the response. So please take care of that while parsing the response. A sample of how to treat them on a website can be found in the xamoom Wordpress Plugin. 
+
