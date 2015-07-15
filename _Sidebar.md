@@ -11,4 +11,4 @@
 * [iOS SDK](https://github.com/xamoom/xamoom-ios-sdk)
 
 # Reference Implementations
-[pingeb.org iOS App](https://github.com/xamoom/xamoom-pingeborg-ios)
+* [pingeb.org iOS App](https://github.com/xamoom/xamoom-pingeborg-ios)
