@@ -12,3 +12,14 @@ Before starting to develop you own solution based on xamoom, you should ensure t
 ## Available APIs
 [Integration API](https://github.com/xamoom/xamoom.github.io/wiki/Integration-API)
 This API can be used to integrate content managed in xamoom into other Content Management Systems, Websites or even Apps.
+
+## Mobile SDKs
+* [iOS SDK](https://github.com/xamoom/xamoom-ios-sdk)
+* **(coming soon)** Android SDK
+
+## Reference Implementations
+We also use these APIs and SDKs to build awesome stuff on top of xamoom and all of this is OpenSource and ready for you to use either as samples on how to use these SDKs and APIs or to modify them and use them in a version you can customize to fit your needs.
+
+* [pingeb.org iOS App](https://github.com/xamoom/xamoom-pingeborg-ios) Reference App for the iOS SDK
+* **(coming soon)** pingeb.org Android App Reference App for the Android SDK
+* pingeb.org Wordpress Plugin Reference Plugin to show how the integration API can be used to pull xamoom content into other systems.
