@@ -26,3 +26,7 @@ This id is generated for every Content item and unique on the system. With this 
 
 ## Content Blocks
 As already mentioned a Content contains a list of ContentBlocks for each langauge. These blocks are abstract definitions of multimedia items. They can be as simple as text, but can also contain for example  a youtube URL, which means that if you want to display this block on an website you should render a Youtube Player here that plays exactly this video, and also more complex types like a so called SpotMap which require a second API call to get the Spots that match the paramters defined in this ContentBlock and then for example show them on a Map on a website or in an App.
+
+## API keys
+For each and every API call you need an API key. These keys are bound to a system, which means that you can only access data of your system with your key. If you try to access a Content item of a different system, the call will fail.
+If you do not know how to get an API key please refer to the [Prequesits] (https://github.com/xamoom/xamoom.github.io/wiki/Prequesits) section.
