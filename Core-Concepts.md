@@ -17,9 +17,12 @@ So let's assume that our marker is assigned to the spot "exhibit 1" and the loca
 
 # Content
 As mentioned earlier a Content, referred to as a Page in the admin web client, is a container for other objects.
-In detail a Content item consists of a list of languages, which contain another list of all ContentBlocks for each langauge, and also some data that is the same in every language, like the cover image.
+In detail a Content item consists of a list of languages, which contain another list of all **ContentBlocks** for each langauge, and also some data that is the same in every language, like the cover image.
 Every time you query the backend for a Content item you will also have to specify the in which language you want the Content item to be. This language can be read for example from the users browser settings or from the language a user has chosen on his smartphone. The backend will then return the content in the desired language, if this particular Content exists in this language, or in the default language specified by the admin, if this Content does not specify this language.
 
 ## Content Ids
 We've already discussed how we can receive a content that is bound to a Spot by using a location indentifier, but there is also another way how we can get a specific content item. We can use its content id.
 This id is generated for every Content item and unique on the system. With this id you can send a request to the backend, also including the desired language, to receive a Content item without the need of a Marker or Spot. This is the way that is used in the Integration API to enable developers like you to integrate Content that is managed in xamoom into other websites, Content Management Systems or anywhere else.
+
+## Content Blocks
+As already mentioned a Content contains a list of ContentBlocks for each langauge. These blocks are abstract definitions of multimedia items. They can be as simple as text, but can also contain for example  a youtube URL, which means that if you want to display this block on an website you should render a Youtube Player here that plays exactly this video, and also more complex types like a so called SpotMap which require a second API call to get the Spots that match the paramters defined in this ContentBlock and then for example show them on a Map on a website or in an App.
