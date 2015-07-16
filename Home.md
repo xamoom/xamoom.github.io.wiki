@@ -7,7 +7,7 @@ If you do not know what xamoom is take a look at our [website](https://xamoom.co
 Before starting to develop you own solution based on xamoom, you should ensure that you meet all the prerequisites and take a look at xamoom's core concepts.
 
 * [Core Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Core-Concepts)
-* [Prerequisites](https://github.com/xamoom/xamoom.github.io/wiki/Prequesits)
+* [Prerequisites](https://github.com/xamoom/xamoom.github.io/wiki/Prerequisites)
 
 ## Available APIs
 [Integration API](https://github.com/xamoom/xamoom.github.io/wiki/Integration-API)
