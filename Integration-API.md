@@ -18,6 +18,7 @@ All methods of this API require a valid API key bound to an active system, eithe
 # Methods
 ## Query Content
 HTTP Method: POST
+
 Path: content
 
 ### Parameters
@@ -27,10 +28,10 @@ Path: content
 
 **page_size** - _Integer (optional, defaults to 10)_
 
-**sort_direction** - _String (optional)_ - Either ASC or DESC
+**sort_direction** - _String (optional, **defaults to ???**)_ - Either ASC or DESC
 
 ### Response
-The response of this method is a JSON Object containing an Array of Content objects containing only their basic information as well as an indicator if there are more pages to load (**has_more** - True or False) and also the cursor id (**cursor**) to get the next page of results.
+The response of this method is a JSON Object containing an Array (**items**) of Content objects including only their basic information as well as an indicator if there are any more pages to load (**has_more** - True or False) and also the cursor id (**cursor**) to get the next page of results.
 Each Content item contains its name, as specified in xamoom, its content_id, which is needed to retrieve the full content and a list of languages this content contains.
 
 ```json
@@ -73,10 +74,12 @@ To get the next page just replace the cursor id with the one you got from the se
 
 ## Get Content by Id
 HTTP Method: POST
+
 Path: content/{content_id}/{language}
 
 ### Parameters
 **content id** - _String_ - A valid content id
+
 **language** - _String_ - The desired language as two-letter shortcode. (examples: de, en, ...)
 
 ### Response
