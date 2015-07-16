@@ -12,13 +12,13 @@ Demo:
 All methods of this API require a valid API key bound to an active system, either on production or demo environment. The API key has to send in ** Authentication ** HTTP Header as plain text.
 
 ## Example
-`curl -X POST -d "{page_size:10}" -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/content_query`
+`curl -X GET -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud-dev.appspot.com/_ah/api/xamoomIntegrationApi/v1/content?ft_query=foo&page_size=2"`
 
 
 # Methods
 ## Query Content
 HTTP Method: POST
-Path: content_query
+Path: content
 
 ### Parameters
 **ft_query** - _String (optional)_ - A full text search query to search for certain Content items by name.
@@ -30,7 +30,7 @@ Path: content_query
 **sort_direction** - _String (optional)_ - Either ASC or DESC
 
 ### Response
-The response of this method is a JSON Object containing an Array of Content objects containing only their basic information as well as an indicator if there are more pages to load for this query and also the cursor id to get the next page of results.
+The response of this method is a JSON Object containing an Array of Content objects containing only their basic information as well as an indicator if there are more pages to load (**has_more** - True or False) and also the cursor id (**cursor**) to get the next page of results.
 Each Content item contains its name, as specified in xamoom, its content_id, which is needed to retrieve the full content and a list of languages this content contains.
 
 ```json
@@ -61,15 +61,15 @@ Each Content item contains its name, as specified in xamoom, its content_id, whi
 ```
 
 ### Example
-Query the first page, containing max 5 items, of Content items having an name that contains "foo".
+Query the first page, containing max. 2 items, of having a name that contains "foo".
 
-`curl -X POST -d "{page_size:5,ft_query:foo}" -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/content_query`
+`curl -X GET -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud-dev.appspot.com/_ah/api/xamoomIntegrationApi/v1/content?ft_query=foo&page_size=2"`
 
-Query the next page of the same query using the cursor that we got in the last response. It is important that you use exactly the same paramters than you used for the first page and just add the cursor parameter.
+Query the next page of the same query using the cursor that we got in the last response. It is important that you use exactly the same paramters than you've used for the first page and just add the cursor parameter.
 
-`curl -X POST -d "{page_size:5,ft_query:foo,cursor:278843dd45d34b6f806a861f15ff4c4f}" -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/content_query`
+`curl -X GET -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud-dev.appspot.com/_ah/api/xamoomIntegrationApi/v1/content?ft_query=foo&page_size=2&cursor=278843dd45d34b6f806a861f15ff4c4f"`
 
-To get the next page just replace the cursor id with the one you got from the second response and so as long as has_more in the response is "True".
+To get the next page just replace the cursor id with the one you got from the second response and so on until has_more in the response is "False".
 
 ## Get Content by Id
 HTTP Method: POST
