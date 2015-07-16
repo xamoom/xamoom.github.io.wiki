@@ -83,16 +83,16 @@ Path: content/{content_id}/{language}
 **language** - _String_ - The desired language as two-letter shortcode. (examples: de, en, ...)
 
 ### Response
-The response of this method is a JSON Object containing an Array (**content_blocks**) of ContentBlock objects as well as the title (**title**), the description (**description**) and also the path (**file_id**) to the content's cover image, if specified. Beside that the response objects also contains a **system_style ** object which is used to transfer all styling options the system admin has set. Colors are transfered as HEX-Codes icons as base64 encoded strings.
+The response of this method is a JSON Object containing an Array (**content_blocks**) of ContentBlock objects as well as the title (**title**), the description (**description**) and also the path (**file_id**) to the content's cover image, if specified. Beside that the response objects also contains a **system_style** object which is used to transfer all styling options the system admin has set. Colors are transfered as HEX-Codes icons as base64 encoded strings.
 
 ```json
 {
- "description": "Some awesome content description in english",
- "title": "The title in english",
+ "description": "Some awesome content description in English",
+ "title": "The title in English",
  "system_id": "1234567890",
  "content_blocks": [
   {
-   "text": "some great text in english",
+   "text": "some great text in English",
    "public": "True",
    "content_block_type": "0"
   },
@@ -118,9 +118,9 @@ The response of this method is a JSON Object containing an Array (**content_bloc
 ```
 
 ### Example
-Get a Content item by id in english.
+Get a Content item by id in English.
 
 `curl -X POST -d "{'content_id':'abccontentid','language':'en'}" -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/get_content_by_content_id`
 
 ### Content Block Types
-Every ContentBlock has a property content_block_type which contains a number. This is used to identify what kind of content block this is and which properties they can contain. Note, that properties that are not set are also not part of the response. So please take care of that while parsing the response. A sample of how to treat them on a website can be found in the xamoom Wordpress Plugin. 
+Every ContentBlock has a property content_block_type which contains a number. This is used to identify what kind of content block this is and which properties they can contain. _Note, that properties that are not set are also not part of the response._ So please take care of that while parsing the response. A sample of how to treat them on a website can be found in the xamoom Wordpress Plugin. 
