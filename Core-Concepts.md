@@ -29,4 +29,4 @@ As already mentioned a Content includes a list of ContentBlocks for each languag
 
 ## API keys
 For each and every API call you need an API key. These keys are bound to a system, which means that you can only access data of your system with your key. If you try to access a Content item of a different system, the call will fail.
-If you do not know how to get an API key please refer to the [Prequesits] (https://github.com/xamoom/xamoom.github.io/wiki/Prequesits) section.
+If you do not know how to get an API key please refer to the [Prerequisites] (https://github.com/xamoom/xamoom.github.io/wiki/Prerequisites) section.
