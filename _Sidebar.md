@@ -2,7 +2,7 @@
 
 # Before you Start
 * [Core Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Core-Concepts)
-* [Perequisites](https://github.com/xamoom/xamoom.github.io/wiki/Prequesits)
+* [Perequisites](https://github.com/xamoom/xamoom.github.io/wiki/Prerequisites)
 
 # APIs
 * [Integration API](https://github.com/xamoom/xamoom.github.io/wiki/Integration-API)
