@@ -73,7 +73,7 @@ To get the next page just replace the cursor id with the one you got from the se
 
 ## Get Content by Id
 HTTP Method: POST
-Path: get_content_by_content_id
+Path: content/{content_id}/{language}
 
 ### Parameters
 **content id** - _String_ - A valid content id
@@ -121,4 +121,3 @@ Get a Content item by id in english.
 
 ### Content Block Types
 Every ContentBlock has a property content_block_type which contains a number. This is used to identify what kind of content block this is and which properties they can contain. Note, that properties that are not set are also not part of the response. So please take care of that while parsing the response. A sample of how to treat them on a website can be found in the xamoom Wordpress Plugin. 
-
