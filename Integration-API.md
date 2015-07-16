@@ -32,7 +32,7 @@ Path: content
 
 ### Response
 The response of this method is a JSON Object containing an Array (**items**) of Content objects including only their basic information as well as an indicator if there are any more pages to load (**has_more** - True or False) and also the cursor id (**cursor**) to get the next page of results.
-Each Content item contains its name, as specified in xamoom, its content_id, which is needed to retrieve the full content and a list of languages this content contains.
+Each Content item contains its name (**name**), as specified in xamoom, its content ID (**content_id**), which is needed to retrieve the full content and a list (**languages**) of languages this content contains.
 
 ```json
 {
