@@ -83,7 +83,7 @@ Path: content/{content_id}/{language}
 **language** - _String_ - The desired language as two-letter shortcode. (examples: de, en, ...)
 
 ### Response
-The response of this method is a JSON Object containing an Array of ContentBlock objects as well as the title, the description and also the path to the content's cover image, if specified. Beside that the response objects also contains a system_style object which is used to transfer all styling options the system admin has set. Colors are transfered as HEX-Codes icons as base64 encoded strings.
+The response of this method is a JSON Object containing an Array (**content_blocks**) of ContentBlock objects as well as the title (**title**), the description (**description**) and also the path (**file_id**) to the content's cover image, if specified. Beside that the response objects also contains a **system_style ** object which is used to transfer all styling options the system admin has set. Colors are transfered as HEX-Codes icons as base64 encoded strings.
 
 ```json
 {
