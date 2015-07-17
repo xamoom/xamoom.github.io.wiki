@@ -12,3 +12,4 @@
 
 # Reference Implementations
 * [pingeb.org iOS App](https://github.com/xamoom/xamoom-pingeborg-ios)
+* [xamoom Wordpress Plugin](https://github.com/xamoom/xamoom-wordpress)
