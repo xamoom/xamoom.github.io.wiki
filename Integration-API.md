@@ -1,5 +1,5 @@
 The Integration API can be used to integrate content managed in xamoom into other Content Management Systems, Websites or even Apps. It does not use location identifiers, Markers or Spots. This API is purely designed to retrieve Content.
-This API is for example everything we use for our xamoom Wordpress Plugin, which allows customers to include Content managed in xamoom into Wordpress based websites keeping full SEO functionality and also automatically synchronizing all changes made in xamoom to the corresponding page in Wordpress. 
+This API is for example everything we use for our [xamoom Wordpress Plugin](https://github.com/xamoom/xamoom-wordpress), which allows customers to include Content managed in xamoom into Wordpress based websites keeping full SEO functionality and also automatically synchronizing all changes made in xamoom to the corresponding page in Wordpress. 
 
 * [Endpoints](#endpoints)
 * [Authentication](#authentication)
@@ -148,7 +148,7 @@ Get a Content item by id in English.
 `curl -X POST -d "{'content_id':'abccontentid','language':'en'}" -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/get_content_by_content_id`
 
 ### Content Block Types
-Every ContentBlock has a property **content_block_type** which contains a number. This is used to identify what kind of content block this is and which properties they can contain. So please take care of that while parsing the response. Also note that all properties except for **content_block_type** and **public** are guaranteed to exist in the response. Properties who are empty do not exist at all in the response. A sample of how to treat them on a website can be found in the xamoom Wordpress Plugin. 
+Every ContentBlock has a property **content_block_type** which contains a number. This is used to identify what kind of content block this is and which properties they can contain. So please take care of that while parsing the response. Also note that all properties except for **content_block_type** and **public** are guaranteed to exist in the response. Properties who are empty do not exist at all in the response. A sample of how to treat them on a website can be found in the [xamoom Wordpress Plugin](https://github.com/xamoom/xamoom-wordpress/blob/master/public/class-xamoom-public.php). 
 
 #### Type 0 - Text
 Text element
