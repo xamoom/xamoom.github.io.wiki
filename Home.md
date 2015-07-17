@@ -22,4 +22,4 @@ We also use these APIs and SDKs to build awesome stuff on top of xamoom and all 
 
 * [pingeb.org iOS App](https://github.com/xamoom/xamoom-pingeborg-ios) Reference App for the iOS SDK
 * pingeb.org Android App **(coming soon)** Reference App for the Android SDK
-* xamoom Wordpress Plugin **(coming soon)** Reference Plugin to show how the integration API can be used to pull xamoom content into other systems.
+* [xamoom Wordpress Plugin](https://github.com/xamoom/xamoom-wordpress) Reference Plugin to show how the integration API can be used to pull xamoom content into other systems.
