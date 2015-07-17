@@ -29,6 +29,7 @@ As already mentioned a Content includes a list of ContentBlocks for each languag
 
 # Object Model
 This is a basic representation of how all that you'll revieve via the API work together. Note that these objects, depending on the API call, often come in a reduced form. Nevertheless this should give you a good overview of how these types play together.
+
 ![Object Model](https://storage.googleapis.com/xamoom-public-resources/developer_resources/API-ClassDiagram.png)
 
 # API keys
