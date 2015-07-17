@@ -264,7 +264,7 @@ Get spots to display on spot map with tag "spar" and in german.
 
 `curl -X GET -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/spotmap?map_tag=spar&language=de"`
 
-# API Erros
+# API Errors
 If an error occurs, the API will responde with an appropiate HTTP Code, for example 400 if you use an invalid content id to retrieve a Content item. Furthermore you'll get an error response json object that will always look like the same. This enables you to process errors always in the same way not matter what caused the error.
 This error object contains the error **code** (as Integer), a **message** which tells yoou what went wrong (as String) and an **errors** array of detail objects containing **domain**, **reason** and also a **message** for each item.
 
