@@ -5,6 +5,8 @@ This API is for example everything we use for our xamoom Wordpress Plugin, which
 * [Authentication](#authentication)
 * [API Errors](#api_errors)
 * [Methods](#methods)
+    * [Query Content](#query_content)
+    * [Get Content by Id](#get_content_by_id)
     * [Get Spot Map](#get_spot_map)
 
 # <a name="endpoints"></a>Endpoints
@@ -41,7 +43,7 @@ This error object contains the error **code** (as Integer), a **message** which 
 ```
 
 # <a name="methods"></a>Methods
-## Query Content
+## <a name="query_content"></a>Query Content
 * HTTP Method: GET
 * Path: content
 
@@ -96,7 +98,7 @@ Query the next page of the same query using the cursor that we got in the last r
 
 To get the next page just replace the cursor id with the one you got from the second response and so on until has_more in the response is "False".
 
-## Get Content by Id
+## <a name="get_content_by_id"></a>Get Content by Id
 * HTTP Method: GET
 * Path: content/{content_id}/{language}
 
