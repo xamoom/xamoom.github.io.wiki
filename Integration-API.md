@@ -17,21 +17,20 @@ All methods of this API require a valid API key bound to an active system, eithe
 
 # Methods
 ## Query Content
-HTTP Method: POST
-
-Path: content
+* HTTP Method: POST
+* Path: content
 
 ### Parameters
-**ft_query** - _String (optional)_ - A full text search query to search for certain Content items by name.
+**ft_query** - _String (optional, if omitted, will return all items without filtering)_ - A full text search query to search for certain Content items by name.
 
-**cursor** - _String (optional)_ - The cursor of the current result page. Leave empty for a new search to get page number one.
+**cursor** - _String (optional, if omitted, will return first page)_ - The cursor of the current result page. Leave empty for a new search to get page number one.
 
 **page_size** - _Integer (optional, defaults to 10)_
 
-**sort_direction** - _String (optional, **defaults to ???**)_ - Either ASC or DESC
+**sort_direction** - _String (optional, defaults to DESC)_ - Either ASC or DESC
 
 ### Response
-The response of this method is a JSON Object containing an Array (**items**) of Content objects including only their basic information as well as an indicator if there are any more pages to load (**has_more** - True or False) and also the cursor id (**cursor**) to get the next page of results.
+The response of this method is a JSON Object containing an Array (**items**) of Content objects including only their basic information as well as an indicator if there are any more pages to load (**has_more** - True or False as String) and also the cursor id (**cursor**) to get the next page of results.
 Each Content item contains its name (**name**), as specified in xamoom, its content ID (**content_id**), which is needed to retrieve the full content and a list (**languages**) of languages this content contains.
 
 ```json
@@ -73,9 +72,8 @@ Query the next page of the same query using the cursor that we got in the last r
 To get the next page just replace the cursor id with the one you got from the second response and so on until has_more in the response is "False".
 
 ## Get Content by Id
-HTTP Method: POST
-
-Path: content/{content_id}/{language}
+* HTTP Method: POST
+* Path: content/{content_id}/{language}
 
 ### Parameters
 **content id** - _String_ - A valid content id
@@ -123,4 +121,112 @@ Get a Content item by id in English.
 `curl -X POST -d "{'content_id':'abccontentid','language':'en'}" -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/get_content_by_content_id`
 
 ### Content Block Types
-Every ContentBlock has a property content_block_type which contains a number. This is used to identify what kind of content block this is and which properties they can contain. _Note, that properties that are not set are also not part of the response!_ So please take care of that while parsing the response. A sample of how to treat them on a website can be found in the xamoom Wordpress Plugin. 
+Every ContentBlock has a property **content_block_type** which contains a number. This is used to identify what kind of content block this is and which properties they can contain. So please take care of that while parsing the response. Also note that all properties except for **content_block_type** and **public** are guaranteed to exist in the response. Properties who are empty do not exist at all in the response. A sample of how to treat them on a website can be found in the xamoom Wordpress Plugin. 
+
+#### Type 0 - Text
+Text element
+
+Properties:
+* **title** - _String_
+* **text** - _String_ - Can contain HTML formatting.
+
+#### Type 1 - Audio
+Audio element, should show an audio player on the client.
+
+* Properties:
+* **title** - _String_
+* **artists** - _String_ 
+* **file_id** - _String_ - Public accessible URL of this audio resource. Possible Formats: MP3, M4A, AAC
+
+#### Type 2 - Youtube
+Youtube Video, should show a native Youtube player on the client.
+
+Properties:
+* **title** - _String_
+* **youtube_url** - _String_ - URL of a Youtube Video
+
+#### Type 3 - Image
+Image Resource, should display the image on the client.
+
+Properties:
+* **title** - _String_
+* **file_id** - _String_ - Public accessible URL of this image resource. Possible Formats: JPG, PNG, GIF, WEBP, SVG
+
+#### Type 4 - Link
+A link to an external Resource
+
+Properties:
+* **title** - _String_
+* **text** - _String_ - The description of where this links points to.
+* **link_type** - _Integer_ - Type of the external resource. This is used to treat different external resource links according to aht it is we're linking to.
+* **link_url** - _Integer_ - The URL of the external resource.
+
+Link Types:
+* FACEBOOK = 0
+* WITTER = 1
+* WEB = 2
+* AMAZON = 3
+* WIKIPEDIA = 4
+* LINKEDIN = 5
+* FLICKR = 6
+* SOUNDCLOUD = 7
+* ITUNES = 8
+* YOUTUBE = 9
+* GOOGLEPLUS = 10
+* TEL = 11
+* EMAIL = 12
+* SPOTIFY = 13
+* GOOGLE_MAPS = 14
+
+
+        elif self.content_block_type == ContentBlockTypes.LINK:
+            message.title = self.title
+            message.text = self.text
+            message.link_type = self.link_type
+
+            #add special link type prefixes
+            if self.link_type == ContentLinkTypes.EMAIL and self.link_url.startswith('mailto:') == False:
+                message.link_url = "mailto:" + self.link_url
+            elif self.link_type == ContentLinkTypes.TEL and self.link_url.startswith('tel:') == False:
+                message.link_url = "tel:" + self.link_url
+            elif self.link_type != ContentLinkTypes.TEL and self.link_type != ContentLinkTypes.EMAIL:
+                if self.link_url.startswith('http://') == False and self.link_url.startswith('https://') == False:
+                    message.link_url = "http://" + self.link_url
+                else:
+                    message.link_url = self.link_url
+            else:
+                message.link_url = self.link_url
+
+        elif self.content_block_type == ContentBlockTypes.EBOOK:
+            message.title = self.title
+            message.artists = self.artists
+
+            media = Media.get_by_id(self.file_id,None)
+            if media != None:
+                message.file_id = gs_public_url + media.file_name
+
+        elif self.content_block_type == ContentBlockTypes.CONTENT:
+            message.title = self.title
+            message.content_id = self.content_id
+        elif self.content_block_type == ContentBlockTypes.SOUNDCLOUD:
+            message.title = self.title
+            message.soundcloud_url = self.soundcloud_url
+        elif self.content_block_type == ContentBlockTypes.DOWNLOAD:
+            message.title = self.title
+            message.text = self.text
+            message.download_type = self.download_type
+
+            media = Media.get_by_id(self.file_id,None)
+            if media != None:
+                message.file_id = gs_public_url + media.file_name
+
+        elif self.content_block_type == ContentBlockTypes.SPOTMAP:
+            message.title = self.title
+            message.spot_map_tag = self.spot_map_tag
+        else:
+            logging.error('Invalid Content Block Type in Entity! ' + str(self.content_block_type))
+
+        message.content_block_type = self.content_block_type
+        message.public = bool_to_string(self.public)
+
+        return message
