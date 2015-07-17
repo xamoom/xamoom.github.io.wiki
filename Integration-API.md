@@ -238,7 +238,7 @@ The response of this method is a JSON Object containing an Array (**items**) of 
   {
    "display_name": "SPAR Supermarkt Piccostraße",
    "description": "a description of this spot",
-   "image": "URL-OF-AN-IMAGE-RESOUCE"
+   "image": "URL-OF-AN-IMAGE-RESOUCE",
    "location": {
     "lat": 46.615074,
     "lon": 14.262524
@@ -263,3 +263,18 @@ The response of this method is a JSON Object containing an Array (**items**) of 
 Get spots to display on spot map with tag "spar" and in german.
 
 `curl -X GET -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/spotmap?map_tag=spar&language=de"`
+
+
+{
+ "error": {
+  "errors": [
+   {
+    "domain": "global",
+    "reason": "badRequest",
+    "message": "Content not found!"
+   }
+  ],
+  "code": 400,
+  "message": "Content not found!"
+ }
+}
