@@ -133,7 +133,7 @@ Properties:
 #### Type 1 - Audio
 Audio element, should show an audio player on the client.
 
-* Properties:
+Properties:
 * **title** - _String_
 * **artists** - _String_ 
 * **file_id** - _String_ - Public accessible URL of this audio resource. Possible Formats: MP3, M4A, AAC
@@ -158,7 +158,7 @@ A link to an external Resource
 Properties:
 * **title** - _String_
 * **text** - _String_ - The description of where this links points to.
-* **link_type** - _Integer_ - Type of the external resource. This is used to treat different external resource links according to aht it is we're linking to.
+* **link_type** - _Integer_ - Type of the external resource. This is used to treat different external resource links according to what it is we're linking to.
 * **link_url** - _Integer_ - The URL of the external resource.
 
 Link Types:
@@ -173,60 +173,49 @@ Link Types:
 * ITUNES = 8
 * YOUTUBE = 9
 * GOOGLEPLUS = 10
-* TEL = 11
-* EMAIL = 12
+* TEL = 11 - (prefixed tel: to automatically open dialer on phones)
+* EMAIL = 12 (prefixed mailto: to automatically open email app)
 * SPOTIFY = 13
 * GOOGLE_MAPS = 14
 
+#### Type 5 - Ebook
+An Ebook resource, should enable the user to download the file.
 
-        elif self.content_block_type == ContentBlockTypes.LINK:
-            message.title = self.title
-            message.text = self.text
-            message.link_type = self.link_type
+Properties:
+* **title** - _String_
+* **artists** - _String_ 
+* **file_id** - _Integer_ - Public accessible URL of this ebook resource. Possible Formats: EPUB, MOBI, PDF
 
-            #add special link type prefixes
-            if self.link_type == ContentLinkTypes.EMAIL and self.link_url.startswith('mailto:') == False:
-                message.link_url = "mailto:" + self.link_url
-            elif self.link_type == ContentLinkTypes.TEL and self.link_url.startswith('tel:') == False:
-                message.link_url = "tel:" + self.link_url
-            elif self.link_type != ContentLinkTypes.TEL and self.link_type != ContentLinkTypes.EMAIL:
-                if self.link_url.startswith('http://') == False and self.link_url.startswith('https://') == False:
-                    message.link_url = "http://" + self.link_url
-                else:
-                    message.link_url = self.link_url
-            else:
-                message.link_url = self.link_url
+#### Type 6 - CONTENT
+Used to link between xamoom Content items.
 
-        elif self.content_block_type == ContentBlockTypes.EBOOK:
-            message.title = self.title
-            message.artists = self.artists
+Properties:
+* **title** - _String_
+* **content_id** - _String_ - Content id of the other content. Can be used to retrieve and display the other content.
 
-            media = Media.get_by_id(self.file_id,None)
-            if media != None:
-                message.file_id = gs_public_url + media.file_name
+#### Type 7 - Soundcloud
+Soundcloud Audio, should show a native Soundcloud player on the client.
 
-        elif self.content_block_type == ContentBlockTypes.CONTENT:
-            message.title = self.title
-            message.content_id = self.content_id
-        elif self.content_block_type == ContentBlockTypes.SOUNDCLOUD:
-            message.title = self.title
-            message.soundcloud_url = self.soundcloud_url
-        elif self.content_block_type == ContentBlockTypes.DOWNLOAD:
-            message.title = self.title
-            message.text = self.text
-            message.download_type = self.download_type
+Properties:
+* **title** - _String_
+* **soundcloud_url** - _String_ - URL of a Soundcloud audio resource.
 
-            media = Media.get_by_id(self.file_id,None)
-            if media != None:
-                message.file_id = gs_public_url + media.file_name
+#### Type 8 - Download
+File resource, should allow user to download this file.
 
-        elif self.content_block_type == ContentBlockTypes.SPOTMAP:
-            message.title = self.title
-            message.spot_map_tag = self.spot_map_tag
-        else:
-            logging.error('Invalid Content Block Type in Entity! ' + str(self.content_block_type))
+Properties:
+* **title** - _String_
+* **text** - _String_ - Description of the file that can be downloaded here.
+* **download_type** - _Integer_ - Type of the file to download. This is used to treat different file types according to their type.
+* **file_id** - _Integer_ - Public accessible URL of this file resource. Possible Formats: VCF, ICAL
 
-        message.content_block_type = self.content_block_type
-        message.public = bool_to_string(self.public)
+Download Types:
+* VCF = 0
+* ICAL = 1
 
-        return message
+#### Type 9 - Spotmap
+Metadata of a map of spots to display.
+
+Properties:
+* **title** - _String_
+* **spot_map_tag** - _String_ - The tags to query for the spots using the spot map query method. The result of this second call should then be displayed on a map. Use this string unaltered to query for the spots.
