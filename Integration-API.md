@@ -186,7 +186,7 @@ Properties:
 * **artists** - _String_ 
 * **file_id** - _Integer_ - Public accessible URL of this ebook resource. Possible Formats: EPUB, MOBI, PDF
 
-#### Type 6 - CONTENT
+#### Type 6 - Content
 Used to link between xamoom Content items.
 
 Properties:
