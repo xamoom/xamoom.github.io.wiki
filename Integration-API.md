@@ -17,7 +17,7 @@ All methods of this API require a valid API key bound to an active system, eithe
 
 # Methods
 ## Query Content
-* HTTP Method: POST
+* HTTP Method: GET
 * Path: content
 
 ### Parameters
@@ -72,7 +72,7 @@ Query the next page of the same query using the cursor that we got in the last r
 To get the next page just replace the cursor id with the one you got from the second response and so on until has_more in the response is "False".
 
 ## Get Content by Id
-* HTTP Method: POST
+* HTTP Method: GET
 * Path: content/{content_id}/{language}
 
 ### Parameters
@@ -219,3 +219,47 @@ Metadata of a map of spots to display.
 Properties:
 * **title** - _String_
 * **spot_map_tag** - _String_ - The tags to query for the spots using the spot map query method. The result of this second call should then be displayed on a map. Use this string unaltered to query for the spots.
+
+## Get Spot Map
+* HTTP Method: GET
+* Path: spotmap
+
+### Parameters
+**map_tag id** - _String_ - A map tag string as recieved from a content block with type 9.
+
+**language** - _String_ - The desired language as two-letter shortcode. (examples: de, en, ...)
+
+### Response
+The response of this method is a JSON Object containing an Array (**items**) of Spot objects. Spot objects consist of **display_name** (String), **description** (String), **image** (String - a URL to an image resource) and a nested location object, containing lat and lon as floats. Note also that while location is guaranteed to be there all other properties could be omitted if they are not set.
+
+```json
+{
+ "items": [
+  {
+   "display_name": "SPAR Supermarkt Piccostraße",
+   "description": "a description of this spot",
+   "image": "URL-OF-AN-IMAGE-RESOUCE"
+   "location": {
+    "lat": 46.615074,
+    "lon": 14.262524
+   },
+   "kind": "xamoomIntegrationApi#enduserItem"
+  },
+  {
+   "display_name": "SPAR Supermarkt Kreisky-Straße",
+   "location": {
+    "lat": 46.615074,
+    "lon": 14.262524
+   },
+   "kind": "xamoomIntegrationApi#enduserItem"
+  }
+ ],
+ "kind": "xamoomIntegrationApi#enduser",
+ "etag": "\"rms4y8UZ70HBugq4QsJDrtcR-H8/O5BqjVloV6fewoGFmssFKPsjvZA\""
+}
+```
+
+### Example
+Get spots to display on spot map with tag "spar" and in german.
+
+`curl -X GET -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/spotmap?map_tag=spar&language=de"`
