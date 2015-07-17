@@ -28,7 +28,7 @@ This id is generated for every Content item and unique across the system. With t
 As already mentioned a Content includes a list of ContentBlocks for each language. These blocks are abstract definitions of multimedia items. They can be as simple as text, but can also contain for example a youtube URL, which means that if you want to display this block on a website you should render a Youtube Player here that plays exactly this video, and also more complex types like a so called SpotMap which require a second API call to get the Spots that match the parameters defined in this ContentBlock and then for example show them on a Map on a website or in an app.
 
 # Object Model
-This is a basic representation of how all that you'll revieve via the API work together. Note that these objects, depending on the API call, often come in a reduced form. Nevertheless this should give you a good overview of how these types play together.
+This is a basic representation of how all objects, that you'll revieve via the API, work together. Note that these objects, depending on the API call, often come in a reduced form. Nevertheless this should give you a good overview of how these objects are related.
 
 ![Object Model](https://storage.googleapis.com/xamoom-public-resources/developer_resources/API-ClassDiagram.png)
 
