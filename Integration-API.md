@@ -1,22 +1,26 @@
 The Integration API can be used to integrate content managed in xamoom into other Content Management Systems, Websites or even Apps. It does not use location identifiers, Markers or Spots. This API is purely designed to retrieve Content.
 This API is for example everything we use for our xamoom Wordpress Plugin, which allows customers to include Content managed in xamoom into Wordpress based websites keeping full SEO functionality and also automatically synchronizing all changes made in xamoom to the corresponding page in Wordpress. 
 
-[Get Spot Map](#get_spot_map)
+* [Endpoints](#endpoints)
+* [Authentication](#authentication)
+* [API Errors](#api_errors)
+* [Methods](#methods)
+    * [Get Spot Map](#get_spot_map)
 
-# Endpoints
+# <a name="endpoints"></a>Endpoints
 Production: 
 `https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/`
 
 Demo: 
 `https://xamoom-api-dot-xamoom-cloud-demo.appspot.com/_ah/api/xamoomIntegrationApi/v1/`
 
-# Authentication
+# <a name="authentication"></a>Authentication
 All methods of this API require a valid API key bound to an active system, either on production or demo environment. The API key has to be sent in ** Authentication ** HTTP Header as plain text.
 
 ## Example
 `curl -X GET -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud-dev.appspot.com/_ah/api/xamoomIntegrationApi/v1/content?ft_query=foo&page_size=2"`
 
-# API Errors
+# <a name="api_errors"></a>API Errors
 If an error occurs, the API will responde with an appropiate HTTP Code, for example 400 if you use an invalid content id to retrieve a Content item. Furthermore you'll get an error response json object that will always look the same. This enables you to process errors always in the same way no matter what caused the error.
 This error object contains the error **code** (as Integer), a **message** which tells yoou what went wrong (as String) and an **errors** array of detail objects containing **domain**, **reason** and also a **message** for each item.
 
@@ -36,7 +40,7 @@ This error object contains the error **code** (as Integer), a **message** which 
 }
 ```
 
-# Methods
+# <a name="methods"></a>Methods
 ## Query Content
 * HTTP Method: GET
 * Path: content
