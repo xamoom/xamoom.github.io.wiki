@@ -15,7 +15,7 @@ This API can be used to integrate content managed in xamoom into other Content M
 
 ## Mobile SDKs
 * [iOS SDK](https://github.com/xamoom/xamoom-ios-sdk)
-* Android SDK **(coming soon)**
+* [Android SDK](https://github.com/xamoom/xamoom-android-sdk)
 
 ## Reference Implementations
 We also use these APIs and SDKs to build awesome stuff on top of xamoom and all of this is OpenSource and ready for you to use either as samples on how to use these SDKs and APIs or to modify them and use them in a version you can customize to fit your needs.
