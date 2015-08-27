@@ -165,12 +165,12 @@ Properties:
 * **artists** - _String_ 
 * **file_id** - _String_ - Public accessible URL of this audio resource. Possible Formats: MP3, M4A, AAC
 
-#### Type 2 - Youtube
-Youtube Video, should show a native Youtube player on the client.
+#### Type 2 - Video
+Video resource URL or Youtube Video URl. If Url does not point to Youtube, but to an actual video file, render Video player otherwise Youtube Player.
 
 Properties:
 * **title** - _String_
-* **youtube_url** - _String_ - URL of a Youtube Video
+* **video_url** - _String_ - URL of a Youtube Video or a Url to a video file resource.
 
 #### Type 3 - Image
 Image Resource, should display the image on the client.
