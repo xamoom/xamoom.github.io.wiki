@@ -40,9 +40,9 @@ All related entities are included, if you get the entity by id, but not if you q
 
 ### Operations
 * GET
-* * get by id
-* * * `../contents/A-VALID-CONTENT-ID` or
-* * * `../contents?id=A-VALID-CONTENT-ID`
+    * get by id
+        * `../contents/A-VALID-CONTENT-ID` or
+        * `../contents?id=A-VALID-CONTENT-ID`
 
 ### Example
 ```json
