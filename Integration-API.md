@@ -1,60 +1,103 @@
-The Integration API can be used to integrate content managed in xamoom into other Content Management Systems, Websites or even Apps. It does not use location identifiers, Markers or Spots. This API is purely designed to retrieve Content.
-This API is for example everything we use for our [xamoom Wordpress Plugin](https://github.com/xamoom/xamoom-wordpress), which allows customers to include Content managed in xamoom into Wordpress based websites keeping full SEO functionality and also automatically synchronizing all changes made in xamoom to the corresponding page in Wordpress. 
+The Integration API can be used to integrate content, managed in xamoom, into other Content Management Systems, Websites or even Apps. It does not use location identifiers, Markers or Spots. This API is purely designed to retrieve Content.
+This API is for example everything we use for our [xamoom Wordpress Plugin](https://github.com/xamoom/xamoom-wordpress), which allows customers to include content, managed in xamoom, into Wordpress based websites keeping full SEO functionality and also automatically synchronize all changes made in xamoom to the corresponding page in Wordpress.
 
-* [Endpoints](#endpoints)
+* [Endpoint](#endpoints)
 * [Authentication](#authentication)
 * [API Errors](#api_errors)
-* [Methods](#methods)
+* [Models](#models)
     * [Query Content](#query_content)
     * [Get Content by Id](#get_content_by_id)
     * [Get Spot Map](#get_spot_map)
 
-# <a name="endpoints"></a>Endpoints
-Production: 
-`https://xamoom-api-dot-xamoom-cloud.appspot.com/_ah/api/xamoomIntegrationApi/v1/`
-
-Demo: 
-`https://xamoom-api-dot-xamoom-cloud-demo.appspot.com/_ah/api/xamoomIntegrationApi/v1/`
+# <a name="endpoints"></a>Endpoint
+`https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/integration/`
 
 # <a name="authentication"></a>Authentication
-All methods of this API require a valid API key bound to an active system, either on production or demo environment. The API key has to be sent in ** Authentication ** HTTP Header as plain text.
+All methods of this API require a valid API key bound to an active system. The API key has to be sent in ** Apikey ** HTTP Header as plain text.
 
 ## Example
-`curl -X GET -H "Content-Type: application/json" -H "Authorization:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud-dev.appspot.com/_ah/api/xamoomIntegrationApi/v1/content?ft_query=foo&page_size=2"`
+`curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/integration/contents?id=A-VALID-CONTENT-ID"`
 
-# <a name="api_errors"></a>API Errors
-If an error occurs, the API will responde with an appropiate HTTP Code, for example 400 if you use an invalid content id to retrieve a Content item. Furthermore you'll get an error response json object that will always look the same. This enables you to process errors always in the same way no matter what caused the error.
-This error object contains the error **code** (as Integer), a **message** which tells yoou what went wrong (as String) and an **errors** array of detail objects containing **domain**, **reason** and also a **message** for each item.
 
+# <a name="models"></a>Models
+## <a name="content"></a>Content
+* Type: contents
+* Path: contents
+
+### Attributes
+* language - (String) Language of this content (TODO LINK TO LANGUAGES) 
+* display-name - (String) Localized title of this content.
+* description - (String) Localized description (excerpt) of this content.
+* cover-image-url - (String) Url of the content's cover image.
+* category - (Int) category of this content. (TODO see categories)
+* tags - (Array<String>) List of this content's tags.
+* languages - (Array<String>) List of this content's available languages. 
+
+### Relationships (all included)
+* blocks - (Array<ContentBlock>) Sorted List of ContentBlocks of this content. TODO Link to content blocks 
+* style - (Sytle) The style of this system. TODO LINK TO Style Message    
+
+### Example
 ```json
 {
- "error": {
-  "errors": [
-   {
-    "domain": "global",
-    "reason": "badRequest",
-    "message": "Content not found!"
-   }
+  "included": [
+    {
+      "type": "styles", 
+      "id": "6588702901927936",
+      "attributes": {
+          "chrome-header-color": "#FF00FF", 
+          "map-pin": "data:image/png;base64,BASE64 BLOB", 
+          "highlight-color": "#ff00ea", 
+          "foreground-color": "#82005d", 
+          "background-color": "#f2f2f2", 
+          "icon": "data:image/png;base64,BASE64 BLOB"
+      }
+    }, 
+    {
+      "type": "contentblocks", 
+      "id": "85312d62a0354a1992a2aeb5abd5fd3c|0",
+      "attributes": {
+          "scale-x": 100.0, 
+          "alt-text": "great alt text", 
+          "title": "SVG", 
+          "file-id": "https://URL-TO-IMAGE", 
+          "is-public": true, 
+          "link-url": "https://IMAGE-LINK", 
+          "block-type": 3
+      }
+    }, ...more content blocks
   ],
-  "code": 400,
-  "message": "Content not found!"
- }
+  "data": {
+    "type": "contents", 
+    "id": "85312d62a0354a1992a2aeb5abd5fd3c"},
+    "relationships": {
+      "style": {
+        "data": {
+          "type": "styles", 
+          "id": "6588702901927936"
+        }
+      }, 
+      "blocks": {
+        "data": [
+          {
+            "type": "contentblocks", 
+            "id": "85312d62a0354a1992a2aeb5abd5fd3c|0"
+          }, ...more content blocks 
+        ]
+      }
+    }, 
+    "attributes": {
+      "category": 76, 
+      "description": "and awesome description.", 
+      "language": "de", 
+      "tags": ["artists"], 
+      "cover-image-url": "https://URL-TO-IMAGE", 
+      "languages": ["de"], 
+      "display-name": "TEST Everything Site"
+    }
 }
 ```
 
-# <a name="methods"></a>Methods
-## <a name="query_content"></a>Query Content
-* HTTP Method: GET
-* Path: content
-
-### Parameters
-**ft_query** - _String (optional, if omitted, will return all items without filtering)_ - A full text search query to search for certain Content items by name.
-
-**cursor** - _String (optional, if omitted, will return first page)_ - The cursor of the current result page. Leave empty for a new search to get page number one.
-
-**page_size** - _Integer (optional, defaults to 10)_
-
-**sort_direction** - _String (optional, defaults to DESC)_ - Either ASC or DESC
 
 ### Response
 The response of this method is a JSON Object containing an Array (**items**) of Content objects including only their basic information as well as an indicator if there are any more pages to load (**has_more** - True or False as String) and also the cursor id (**cursor**) to get the next page of results.
