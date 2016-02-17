@@ -33,9 +33,16 @@ All methods of this API require a valid API key bound to an active system. The A
 * tags - (Array<String>) List of this content's tags.
 * languages - (Array<String>) List of this content's available languages. 
 
-### Relationships (all included)
+### Relationships
+All related entities are included, if you get the entity by id, but not if you query for entities.
 * blocks - (Array<ContentBlock>) Sorted List of ContentBlocks of this content. TODO Link to content blocks 
-* style - (Sytle) The style of this system. TODO LINK TO Style Message    
+* style - (Sytle) The style of this system. TODO LINK TO Style Message   
+
+### Operations
+* GET
+* * get by id
+* * * `../contents/A-VALID-CONTENT-ID` or
+* * * `../contents?id=A-VALID-CONTENT-ID`
 
 ### Example
 ```json
