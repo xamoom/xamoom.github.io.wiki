@@ -38,7 +38,7 @@ All related entities are included, if you get the entity by id, but not if you q
 * blocks - (Array<ContentBlock>) Sorted List of ContentBlocks of this content. TODO Link to content blocks 
 * style - (Sytle) The style of this system. TODO LINK TO Style Message   
 
-### Operations
+### Allowed HTTP Methods
 ####GET
 #####get by id
 Used to retreive a single content entity by id.
