@@ -47,9 +47,10 @@ Used to retreive a single content entity by id.
 
 #####query
 Used to query for a list of content entities. This will only return content entities of the system that is associated with the api key and also just published ones.
+
 **Allowed Filters:**
-* name - Fulltext search in names and tags. Example: `../contents?filter[name]=Awesome`
-* tags - Search content items having given tags. Example: `../contents?filter[tags]=['tag1','tag2']`
+* **name** - Fulltext search in names and tags. Example: `../contents?filter[name]=Awesome`
+* **tags** - Search content items having given tags. Example: `../contents?filter[tags]=['tag1','tag2']`
 
 
 ### Example
