@@ -114,8 +114,8 @@ All related entities are included, if you get the entity by id, but not if you q
 Spot entities represent spots created in xamoom with all their information. Integration API only retrieves active spots.
 
 ### Attributes
-* **name** - (String) Language of this content (en ,de, ...)
-* **description** - (String) Localized title of this content.
+* **name** - (String) Localized name of this spot.
+* **description** - (String)  Localized description of this spot.
 * **position-latitude** - (Float) Latitude of this spot.
 * **position-longitude** - (Float) Longitude of this spot.
 * **image** - (String, optional) Url of the spot's image.
