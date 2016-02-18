@@ -42,5 +42,26 @@ To specify the sort direction of each sort expression you can add a '+' (ASC, de
 
 Which sort expressions can be used on which models is specified in the documentation of the API endpoint's model specification.
 
+# Paging
+All queries return their results as pages. In the meta object in the response object of a query you'll always find a cursor for the next page, a boolean "has-more", that tells you if there will is a next page, and an attribute "total", which contains the total number of results for this query.
+
+```json
+{
+  "cursor":"CURSOR-VALUE",
+  "has-more":true,
+  "total":42
+}
+```
+
+You can specify the page size you'll retrieve on each page by adding the query parameter "page[size]" to the request url. Page size defaults to 10 and is limited to a maximum of 100 entities per page.
+
+`page[size]=20`
+
+To get the next page of a query just append the cursor you've received in the last page result in meta->cursor to the url as query parameter page[cursor]. Do not forget to keep the rest of the url the same. While paging page[size] has to be the same for every page.
+
+`page[cursor]=CURSOR-VALUE`
+
+Stop paging as soon as a page response meta->has-more flag is false.
+
 # <a name="errors"></a>Errors
 All errors returned by the API are returned as json:api error objects. see -> [http://jsonapi.org/format/#error-objects](http://jsonapi.org/format/#error-objects)
