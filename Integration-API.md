@@ -116,8 +116,8 @@ Spot entities represent spots created in xamoom with all their information. Inte
 ### Attributes
 * **name** - (String) Language of this content (en ,de, ...)
 * **description** - (String) Localized title of this content.
-* **position-latitude** - (String) Localized description (excerpt) of this content.
-* **position-longitude** - (String, optional) Url of the content's cover image.
+* **position-latitude** - (Float) Latitude of this spot.
+* **position-longitude** - (Float) Longitude of this spot.
 * **image** - (String, optional) Url of the spot's image.
 * **category** - (Int, optional) category of this spot. (TODO see categories)
 * **tags** - (Array<String>) This spot's tags.
