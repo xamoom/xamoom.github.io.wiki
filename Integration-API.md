@@ -82,6 +82,8 @@ This example shows how to get a specific content entity by id using the integrat
 * Type: contents
 * Path: /contents
 
+Content entities contain all information of a page created in xamoom. Their content blocks are related entities and will only be included if you query for a content entity by id. Integration API only retrieves published content entities.
+
 ### Attributes
 * **language** - (String) Language of this content (en ,de, ...)
 * **display-name** - (String) Localized title of this content.
@@ -109,6 +111,8 @@ All related entities are included, if you get the entity by id, but not if you q
 * Type: spots
 * Path: /spots
 
+Spot entities represent spots created in xamoom with all their information. Integration API only retrieves active spots.
+
 ### Attributes
 * **name** - (String) Language of this content (en ,de, ...)
 * **description** - (String) Localized title of this content.
@@ -130,12 +134,12 @@ All related entities are included, if you get the entity by id, but not if you q
 * **distance** - Distance to given geopoint. Requires lat and lon filters to be set. Example: `../spots?sort=distance`
 
 # <a name="nestedmodels"></a>Nested Models
-You can NOT query or retreive these entities alone. You will only get them as nested and included relationships in other entities.
+You can NOT query or retrieve these entities alone. You will only get them as nested and included relationships in other entities.
 
 ## <a name="style"></a>Style
 * Type: **styles**
 
-Style entities contain all styleing information of the customers System.
+Style entities contain all styling information of the customers System.
 
 ### Attributes
 * **foreground-color** - (String) HEX color.  
@@ -149,7 +153,7 @@ Style entities contain all styleing information of the customers System.
 * Type: **contentblocks**
 
 ContentBlocks are the actual content of a content entity. They contain different properties to indicate what this block should look link-type
-and which information it should contain. Integration API only serves content blocks that are "public" (mobile exclusive = false). You will retreive them as included entities, if you get a content entity by id, but not in queries.  The list of content blocks included is already sorted the way the content creator wants them to be. TODO There are several different content block types with different properties. To see which are available and what the are used for see TODO ContentBlockTypes.
+and which information it should contain. Integration API only serves content blocks that are "public" (mobile exclusive = false). You will retrieve them as included entities, if you get a content entity by id, but not in queries.  The list of content blocks included is already sorted the way the content creator wants them to be. TODO There are several different content block types with different properties. To see which are available and what the are used for see TODO ContentBlockTypes.
 
 ### Attributes
 * **block-type** - (Int) Indicates the type of this block.
