@@ -153,7 +153,7 @@ Style entities contain all styling information of the customers System.
 * Type: **contentblocks**
 
 ContentBlocks are the actual content of a content entity. They contain different properties to indicate what this block should look link-type
-and which information it should contain. Integration API only serves content blocks that are "public" (mobile exclusive = false). You will retrieve them as included entities, if you get a content entity by id, but not in queries.  The list of content blocks included is already sorted the way the content creator wants them to be. There are several different content block types with different properties. To see which are available and what the are used for see [supported content block types](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Content-Block-Types)).
+and which information it should contain. Integration API only serves content blocks that are "public" (mobile exclusive = false). You will retrieve them as included entities, if you get a content entity by id, but not in queries.  The list of content blocks included is already sorted the way the content creator wants them to be. There are several different content block types with different properties. To see which are available and what the are used for see [supported content block types](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Content-Block-Types).
 
 ### Attributes
 * **block-type** - (Int) Indicates the type of this block.
@@ -172,3 +172,4 @@ and which information it should contain. Integration API only serves content blo
 * **video-url** - (String, optional) Url to an external video. Either to a file, a Youtube Video or a Vimeo Video. If this points to youtube or vimeo, id has to be extracted from the url to show a player playing that video. Only on block types VIDEO
 * **show-content-on-spotmap** - (bool, optional) Indicates if links to content should be shown on the spots on the map or not. Use "include_content=true" in spot query to get the spot<->content relation in query if this is set to true. Only on block type SPOTMAP
 * **alt-text** - (String, optional) Alternative text for images. Only on block type IMAGE
+v
