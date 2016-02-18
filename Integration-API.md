@@ -133,7 +133,16 @@ All related entities are included, if you get the entity by id, but not if you q
 You can NOT query or retreive these entities alone. You will only get them as nested and included relationships in other entities.
 
 ## <a name="style"></a>Style
-* Type: **styles**contentoded image.
+* Type: **styles**
+
+Style entities contain all styleing information of the customers System.
+
+### Attributes
+* **foreground-color** - (String) HEX color.  
+* **background-color** - (String) HEX color.
+* **highlight-color** - (String) HEX color.
+* **chrome-header-color** - (String, optional) HEX color.
+* **icon** - (String, optional) base64 encoded image.
 * **map-pin** - (String, optional) base64 encoded image.
 
 ## <a name="contentblock"></a>ContentBlock
