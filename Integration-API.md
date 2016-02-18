@@ -1,7 +1,5 @@
 The Integration API can be used to integrate content, managed in xamoom, into other Content Management Systems, Websites or even custom applications.
-It does not use location identifiers, Markers or Spots. This API is purely designed to retrieve Content.
-This API is for example everything we use for our [xamoom Wordpress Plugin](https://github.com/xamoom/xamoom-wordpress), which allows customers to include content,
-managed in xamoom, into Wordpress based websites keeping full SEO functionality and also automatically synchronize all changes made in xamoom to the corresponding page in Wordpress.
+It does not use location identifiers, Markers or Spots. This API is purely designed to retrieve Content. This API is for example everything we use for our [xamoom Wordpress Plugin](https://github.com/xamoom/xamoom-wordpress), which allows customers to include content, managed in xamoom, into Wordpress based websites keeping full SEO functionality and also automatically synchronize all changes made in xamoom to the corresponding page in Wordpress.
 
 * [API Endpoint](#endpoints)
 * [API Errors](#api_errors)
@@ -135,7 +133,7 @@ You can NOT query or retreive these entities alone. You will only get them as ne
 ## <a name="content"></a>Style
 * Type: **styles**
 
-Style entities contain all styling information of the customers System. 
+Style entities contain all styling information of the customers System.
 
 ### Attributes
 * **foreground-color** - (String) HEX color.  
@@ -144,3 +142,27 @@ Style entities contain all styling information of the customers System.
 * **chrome-header-color** - (String, optional) HEX color.
 * **icon** - (String, optional) base64 encoded image.
 * **map-pin** - (String, optional) base64 encoded image.
+
+## <a name="content"></a>ContentBlock
+* Type: **contentblocks**
+
+ContentBlocks are the actual content of a content entity. They contain different properties to indicate what this block should look link-type
+and which information it should contain. Integration API only serves content blocks that are "public" (mobile exclusive = false). You will retreive them as included entities, if you get a content entity by id, but not in queries.  The list of content blocks included is already sorted the way the content creator wants them to be. TODO There are several different content block types with different properties. To see which are available and what the are used for see TODO ContentBlockTypes.
+
+### Attributes
+* **block-type** - (Int) Indicates the type of this block.
+* **is-public** - (bool) Always true on Integration API.
+* **title** - (String, optional) Title property of this block. Could be set for all block types.
+* **text** - (String, optional) Text property of this block. Only on block types TEXT, LINK & DOWNLOAD
+* **artists** - (String, optional) Artist property of this block. Only on block types AUDIO & EBOOK
+* **file-id** - (String, optional) Url to a file associated with this block. Only on block types AUDIO, IMAGE, DOWNLOAD & EBOOK
+* **soundcloud-url** - (String, optional) Url to a soundcloud audio page. Only on block type SOUNDCLOUD
+* **link-type** - (Int, optional) Indicates the link type of this block. Only on block type LINK (TODO see content link Types.)
+* **link-url** - (String, optional) Url to an external website. Only on block types IMAGE & LINK
+* **content-id** - (String, optional) Id of another xamoom content entity associated with this block. Only on block type CONTENT
+* **download-type** - (Int, optional) Indicates the download type of this block. Only on block type DOWNLOAD (TODO see content download Types.)
+* **spot-map-tags** - (Array<String>, optional) Tags associated to a specific spot map used to query for spots with these tag to show a spot map. Only on block type SPOTMAP
+* **scale-x** - (Float, optional) Used to specify how much an image should be scaled horizontally. Only on block type IMAGE
+* **video-url** - (String, optional) Url to an external video. Either to a file, a Youtube Video or a Vimeo Video. If this points to youtube or vimeo, id has to be extracted from the url to show a player playing that video. Only on block types VIDEO
+* **show-content-on-spotmap** - (bool, optional) Indicates if links to content should be shown on the spots on the map or not. Use "include_content=true" in spot query to get the spot<->content relation in query if this is set to true. Only on block type SPOTMAP
+* **alt-text** - (String, optional) Alternative text for images. Only on block type IMAGE
