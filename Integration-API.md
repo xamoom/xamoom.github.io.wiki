@@ -1,59 +1,22 @@
-The Integration API can be used to integrate content, managed in xamoom, into other Content Management Systems, Websites or even Apps. It does not use location identifiers, Markers or Spots. This API is purely designed to retrieve Content.
-This API is for example everything we use for our [xamoom Wordpress Plugin](https://github.com/xamoom/xamoom-wordpress), which allows customers to include content, managed in xamoom, into Wordpress based websites keeping full SEO functionality and also automatically synchronize all changes made in xamoom to the corresponding page in Wordpress.
+The Integration API can be used to integrate content, managed in xamoom, into other Content Management Systems, Websites or even custom applications.
+It does not use location identifiers, Markers or Spots. This API is purely designed to retrieve Content.
+This API is for example everything we use for our [xamoom Wordpress Plugin](https://github.com/xamoom/xamoom-wordpress), which allows customers to include content,
+managed in xamoom, into Wordpress based websites keeping full SEO functionality and also automatically synchronize all changes made in xamoom to the corresponding page in Wordpress.
 
-* [Endpoint](#endpoints)
-* [Authentication](#authentication)
+* [API Endpoint](#endpoints)
 * [API Errors](#api_errors)
 * [Models](#models)
     * [Query Content](#query_content)
     * [Get Content by Id](#get_content_by_id)
     * [Get Spot Map](#get_spot_map)
 
-# <a name="endpoints"></a>Endpoint
+# <a name="endpoints"></a>API Endpoint
 `https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/integration/`
 
-# <a name="authentication"></a>Authentication
-All methods of this API require a valid API key bound to an active system. The API key has to be sent in ** Apikey ** HTTP Header as plain text.
-
 ## Example
-`curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/integration/contents?id=A-VALID-CONTENT-ID"`
+This example shows how to get a specific content entity by id using the integration api.
+`curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/integration/contents/A-VALID-CONTENT-ID"`
 
-
-# <a name="models"></a>Models
-## <a name="content"></a>Content
-* Type: contents
-* Path: contents
-
-### Attributes
-* language - (String) Language of this content (TODO LINK TO LANGUAGES) 
-* display-name - (String) Localized title of this content.
-* description - (String) Localized description (excerpt) of this content.
-* cover-image-url - (String) Url of the content's cover image.
-* category - (Int) category of this content. (TODO see categories)
-* tags - (Array<String>) List of this content's tags.
-* languages - (Array<String>) List of this content's available languages. 
-
-### Relationships
-All related entities are included, if you get the entity by id, but not if you query for entities.
-* blocks - (Array<ContentBlock>) Sorted List of ContentBlocks of this content. TODO Link to content blocks 
-* style - (Sytle) The style of this system. TODO LINK TO Style Message   
-
-### Allowed HTTP Methods
-####GET
-#####get by id
-Used to retreive a single content entity by id.
-* `../contents/A-VALID-CONTENT-ID` or
-* `../contents?id=A-VALID-CONTENT-ID`
-
-#####query
-Used to query for a list of content entities. This will only return content entities of the system that is associated with the api key and also just published ones.
-
-**Allowed Filters:**
-* **name** - Fulltext search in names and tags. Example: `../contents?filter[name]=Awesome`
-* **tags** - Search content items having given tags. Example: `../contents?filter[tags]=['tag1','tag2']`
-
-
-### Example
 ```json
 {
   "included": [
@@ -114,37 +77,59 @@ Used to query for a list of content entities. This will only return content enti
 }
 ```
 
+# <a name="models"></a>Models
+## <a name="content"></a>Content
+* Type: contents
+* Path: /contents
 
-### Response
-The response of this method is a JSON Object containing an Array (**items**) of Content objects including only their basic information as well as an indicator if there are any more pages to load (**has_more** - True or False as String) and also the cursor id (**cursor**) to get the next page of results.
-Each Content item contains its name (**name**), as specified in xamoom, its content ID (**content_id**), which is needed to retrieve the full content and a list (**languages**) of languages this content contains.
+### Attributes
+* language - (String) Language of this content (en ,de, ...) 
+* display-name - (String) Localized title of this content.
+* description - (String) Localized description (excerpt) of this content.
+* cover-image-url - (String) Url of the content's cover image.
+* category - (Int) category of this content. (TODO see categories)
+* tags - (Array<String>) List of this content's tags.
+* languages - (Array<String>) List of this content's available languages. 
 
-```json
-{
- "has_more": "True",
- "cursor": "278843dd45d34b6f806a861f15ff4c4f",
- "items": [
-  {
-   "languages": [
-    "de"
-   ],
-   "content_id": "abccontentid",
-   "name": "Content One",
-   "kind": "xamoomIntegrationApi#integrationItem"
-  },
-  {
-   "languages": [
-    "de"
-   ],
-   "content_id": "xyzcontentid",
-   "name": "Content Two",
-   "kind": "xamoomIntegrationApi#integrationItem"
-  }
- ],
- "kind": "xamoomIntegrationApi#integration",
- "etag": "\"-Sz0z2JF6SOMAw484RyLf2SetjQ/t7hswK9yjMN1n0XYulTMsfss9hM\""
-}
-```
+### Relationships
+All related entities are included, if you get the entity by id, but not if you query for entities.
+* blocks - (Array<ContentBlock>) Sorted List of ContentBlocks of this content. TODO Link to content blocks 
+* style - (Sytle) The style of this system. TODO LINK TO Style Message   
+
+### Allowed HTTP Methods
+####GET
+#####get by id
+Used to retreive a single content entity by id.
+* `../contents/A-VALID-CONTENT-ID` or
+* `../contents?id=A-VALID-CONTENT-ID`
+
+#####query
+Used to query for a list of content entities. This will only return content entities of the system that is associated with the api key and also just published ones.
+
+**Allowed Filters:**
+* **name** - Fulltext search in names and tags. Example: `../contents?filter[name]=Awesome`
+* **tags** - Search content items having given tags. Example: `../contents?filter[tags]=['tag1','tag2']`
+
+
+
+
+
+## <a name="content"></a>Style
+* Type: **styles**
+
+Style entities contain all styleing information of the customers System. You can NOT query for them alone.
+You will only get them as nested and included relationships in other entities, such as content.
+
+### Attributes
+* **foreground-color** - (String) HEX color.  
+* **background-color** - (String) HEX color.
+* **highlight-color** - (String) HEX color.
+* **chrome-header-color** - (String, optional) HEX color. 
+* **icon** - (String, optional) base64 encoded image.
+* **map-pin** - (String, optional) base64 encoded image.
+
+
+##OLD
 
 ### Example
 Query the first page, containing max. 2 items, of having a name that contains "foo".
