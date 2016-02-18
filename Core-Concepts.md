@@ -5,7 +5,6 @@ xamoom connects physical places and real life objects with content items. This m
 * [Content](#content)
     * [Content Ids](#content_ids)
     * [Content Blocks](#content_blocks)
-* [Object Model](#object_model)
 * [API Keys](#api_keys)
 
 # <a name="connecting_things_and_places"></a>Connecting things and places
@@ -37,4 +36,4 @@ As already mentioned a Content includes a list of ContentBlocks for each languag
 
 # <a name="api_keys"></a>API keys
 For each and every API call you need an API key. These keys are bound to a system, which means that you can only access data of your system with your key. If you try to access a Content item of a different system, the call will fail.
-If you do not know how to get an API key please refer to the [Prerequisites] (https://github.com/xamoom/xamoom.github.io/wiki/Prerequisites) section.
+YOu can find your API key by logging into you xamoom system on [xamoom.net](http://xamoom.net). There you go to the settings page and on the right side panel you'll find your API key. If you can't find it there, please contact us.
