@@ -1,5 +1,5 @@
 The Integration API can be used to integrate content, managed in xamoom, into other Content Management Systems, Websites or even custom applications.
-It does not use location identifiers, Markers or Spots. This API is purely designed to retrieve Content. This API is for example everything we use for our [xamoom Wordpress Plugin](https://github.com/xamoom/xamoom-wordpress), which allows customers to include content, managed in xamoom, into Wordpress based websites keeping full SEO functionality and also automatically synchronize all changes made in xamoom to the corresponding page in Wordpress.
+It does not use location identifiers, Markers or Spots. This API is purely designed to retrieve Content. This API is for example everything we use for our [xamoom Wordpress Plugin](https://github.com/xamoom/xamoom-wordpress), which allows customers to include content, managed in xamoom, into Wordpress based websites keeping full SEO functionality and also automatically synchronize all changes made in xamoom to the corresponding page in Wordpress. This Wordpress Plugin is also OpenSource and can be used to find out how to communicate with this API and howto display certain content blocks.
 
 * [API Endpoint](#endpoints)
 * [Example](#example)
