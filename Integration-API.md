@@ -153,7 +153,7 @@ Style entities contain all styling information of the customers System.
 * Type: **contentblocks**
 
 ContentBlocks are the actual content of a content entity. They contain different properties to indicate what this block should look link-type
-and which information it should contain. Integration API only serves content blocks that are "public" (mobile exclusive = false). You will retrieve them as included entities, if you get a content entity by id, but not in queries.  The list of content blocks included is already sorted the way the content creator wants them to be. TODO There are several different content block types with different properties. To see which are available and what the are used for see TODO ContentBlockTypes.
+and which information it should contain. Integration API only serves content blocks that are "public" (mobile exclusive = false). You will retrieve them as included entities, if you get a content entity by id, but not in queries.  The list of content blocks included is already sorted the way the content creator wants them to be. There are several different content block types with different properties. To see which are available and what the are used for see [supported content block types](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Content-Block-Types)).
 
 ### Attributes
 * **block-type** - (Int) Indicates the type of this block.
@@ -163,10 +163,10 @@ and which information it should contain. Integration API only serves content blo
 * **artists** - (String, optional) Artist property of this block. Only on block types AUDIO & EBOOK
 * **file-id** - (String, optional) Url to a file associated with this block. Only on block types AUDIO, IMAGE, DOWNLOAD & EBOOK
 * **soundcloud-url** - (String, optional) Url to a soundcloud audio page. Only on block type SOUNDCLOUD
-* **link-type** - (Int, optional) Indicates the link type of this block. Only on block type LINK (see -> [supported link types](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Link-Types)
+* **link-type** - (Int, optional) Indicates the link type of this block. Only on block type LINK (see -> [supported link types](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Link-Types))
 * **link-url** - (String, optional) Url to an external website. Only on block types IMAGE & LINK
 * **content-id** - (String, optional) Id of another xamoom content entity associated with this block. Only on block type CONTENT
-* **download-type** - (Int, optional) Indicates the download type of this block. Only on block type DOWNLOAD [supported download types](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Download-Types)
+* **download-type** - (Int, optional) Indicates the download type of this block. Only on block type DOWNLOAD [supported download types](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Download-Types))
 * **spot-map-tags** - (Array<String>, optional) Tags associated to a specific spot map used to query for spots with these tag to show a spot map. Only on block type SPOTMAP
 * **scale-x** - (Float, optional) Used to specify how much an image should be scaled horizontally. Only on block type IMAGE
 * **video-url** - (String, optional) Url to an external video. Either to a file, a Youtube Video or a Vimeo Video. If this points to youtube or vimeo, id has to be extracted from the url to show a player playing that video. Only on block types VIDEO
