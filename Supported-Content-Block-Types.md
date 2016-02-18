@@ -5,7 +5,7 @@ The following content block types are supported by xamoom. They are used to gene
 * **1** = Audio
   * Should result in an audio player to play the given audio file.
 * **2** = Video
-  * Should result in a video player to play the given video file, a youtube player or vimeo player, depending on Url.
+  * Should result in a video player to play the given video file, a YouTube player or Vimeo player, depending on Url.
 * **3** = Image
   * Should result the given image incl. alternative text, if given, and scale according to scale-x horizontally.
 * **4** = Link
@@ -15,7 +15,7 @@ The following content block types are supported by xamoom. They are used to gene
 * **6** = content
   * Should result in an easily clickable link to the referenced content.
 * **7** = Soundcloud
-  * Should result in a video player to play the given video file, a youtube player or vimeo player, depending on Url.
+  * Should result in a video player to play the given video file, a YouTube player or Vimeo player, depending on Url.
 * **8** = Download
   * Should result in an easily clickable link to download the file and also fit in design according to download type.
 * **9** = Spotmap
