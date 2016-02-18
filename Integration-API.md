@@ -89,7 +89,7 @@ Content entities contain all information of a page created in xamoom. Their cont
 * **display-name** - (String) Localized title of this content.
 * **description** - (String) Localized description (excerpt) of this content.
 * **cover-image-url** - (String, optional) Url of the content's cover image.
-* **category** - (Int, optional) category of this content. (TODO see categories)
+* **category** - (Int, optional) category of this content. (see -> [supported categories](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Categories))
 * **tags** - (Array<String>, optional) List of this content's tags.
 * **languages** - (Array<String>) List of this content's available languages. (see -> [supported languages](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Languages))
 
@@ -119,7 +119,7 @@ Spot entities represent spots created in xamoom with all their information. Inte
 * **position-latitude** - (Float) Latitude of this spot.
 * **position-longitude** - (Float) Longitude of this spot.
 * **image** - (String, optional) Url of the spot's image.
-* **category** - (Int, optional) category of this spot. (TODO see categories)
+* **category** - (Int, optional) category of this spot. (see -> [supported categories](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Categories))
 * **tags** - (Array<String>) This spot's tags.
 
 ### Allowed HTTP Methods
