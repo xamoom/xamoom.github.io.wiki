@@ -85,13 +85,13 @@ This example shows how to get a specific content entity by id using the integrat
 Content entities contain all information of a page created in xamoom. Their content blocks are related entities and will only be included if you query for a content entity by id. Integration API only retrieves published content entities.
 
 ### Attributes
-* **language** - (String) Language of this content (en ,de, ...)
+* **language** - (String) Language of this content (see -> [supported languages](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Languages))
 * **display-name** - (String) Localized title of this content.
 * **description** - (String) Localized description (excerpt) of this content.
 * **cover-image-url** - (String, optional) Url of the content's cover image.
 * **category** - (Int, optional) category of this content. (TODO see categories)
 * **tags** - (Array<String>, optional) List of this content's tags.
-* **languages** - (Array<String>) List of this content's available languages.
+* **languages** - (Array<String>) List of this content's available languages. (see -> [supported languages](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Languages))
 
 ### Relationships
 All related entities are included, if you get the entity by id, but not if you query for entities.
