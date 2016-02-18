@@ -15,7 +15,7 @@ The following languages are supported by xamoom. All APIs use these identifiers.
  * **bg** = български
  * **bs** = Bosanski
  * **ca** = Català
-  * **cz** = Čeština
+ * **cz** = Čeština
  * **da** = Dansk
  * **el** = ελληνική
  * **et** = Eesti
