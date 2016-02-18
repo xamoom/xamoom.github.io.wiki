@@ -95,8 +95,8 @@ Content entities contain all information of a page created in xamoom. Their cont
 
 ### Relationships
 All related entities are included, if you get the entity by id, but not if you query for entities.
-* **blocks** - (Array<ContentBlock>) Sorted List of ContentBlocks of this content. TODO Link to content blocks
-* **style** - (Style) The style of this system. TODO LINK TO Style Message   
+* **blocks** - (Array<ContentBlock>) Sorted List of ContentBlocks of this content. (see -> [ContentBlock](#contentblock))
+* **style** - (Style) The style of this system. (see -> [Style](#style))
 
 ### Allowed HTTP Methods
 ####GET
