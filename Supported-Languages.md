@@ -1,0 +1,35 @@
+The following languages are supported in xamoom. All APIs use these identifiers.
+
+ * **cz**
+ * **de**
+ * **es**
+ * **en**
+ * **fr**
+ * **hr**
+ * **hu**
+ * **it**
+ * **si**
+ * **sl**
+ * **sk**
+ * **nl**
+ * **pt**
+ * **bg**
+ * **bs**
+ * **ca**
+ * **da**
+ * **el**
+ * **et**
+ * **fi**
+ * **is**
+ * **lt**
+ * **lv**
+ * **mk**
+ * **nn**
+ * **pl**
+ * **ro**
+ * **ru**
+ * **se**
+ * **sq**
+ * **sr**
+ * **tr**
+ * **uk**
