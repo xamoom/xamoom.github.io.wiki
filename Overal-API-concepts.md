@@ -20,14 +20,15 @@ All API calls require a valid API key bound to an active system. The API key has
 ## Example
 `curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/integration/contents/A-VALID-CONTENT-ID`
 
-# Query filters
+# <a name="queries"></a>Queries
+## Filtering
 To filter in queries so called filters can be used as query paramters added to the request url in the following format:
 
 `filter[FILTER-NAME]=FILTER-VALUE`
 
 Which filter can be used on which models is specified in the documentation of the API endpoint's model specification.
 
-# Query sorts
+## Sorting
 To sort query results you can add a sort query paramters to the request url.
 
 `sort=SORTEXPRESSION`
@@ -42,7 +43,7 @@ To specify the sort direction of each sort expression you can add a '+' (ASC, de
 
 Which sort expressions can be used on which models is specified in the documentation of the API endpoint's model specification.
 
-# Paging
+## Paging
 All queries return their results as pages. In the meta object in the response object of a query you'll always find a cursor for the next page, a boolean "has-more", that tells you if there will is a next page, and an attribute "total", which contains the total number of results for this query.
 
 ```json
