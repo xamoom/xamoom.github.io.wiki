@@ -2,16 +2,18 @@ The Integration API can be used to integrate content, managed in xamoom, into ot
 It does not use location identifiers, Markers or Spots. This API is purely designed to retrieve Content. This API is for example everything we use for our [xamoom Wordpress Plugin](https://github.com/xamoom/xamoom-wordpress), which allows customers to include content, managed in xamoom, into Wordpress based websites keeping full SEO functionality and also automatically synchronize all changes made in xamoom to the corresponding page in Wordpress.
 
 * [API Endpoint](#endpoints)
-* [API Errors](#api_errors)
+* [Example](#example)
 * [Models](#models)
-    * [Query Content](#query_content)
-    * [Get Content by Id](#get_content_by_id)
-    * [Get Spot Map](#get_spot_map)
+    * [Content](#content)
+    * [Spot](#spot)
+* [Nested Models](#nestedmodels)
+    * [Style](#style)
+    * [ContentBlock](#contentblock)
 
 # <a name="endpoints"></a>API Endpoint
 `https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/integration/`
 
-## Example
+# <a name="example"></a>Example
 This example shows how to get a specific content entity by id using the integration api.
 `curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/integration/contents/A-VALID-CONTENT-ID"`
 
@@ -103,7 +105,7 @@ All related entities are included, if you get the entity by id, but not if you q
 **Allowed Sort Expressions:**
 * **name** - Internal name of content entity. Example: `../contents?sort=name`
 
-## <a name="content"></a>Spot
+## <a name="spot"></a>Spot
 * Type: spots
 * Path: /spots
 
@@ -127,23 +129,14 @@ All related entities are included, if you get the entity by id, but not if you q
 * **name** - Internal name of spot entity. Example: `../spots?sort=name`
 * **distance** - Distance to given geopoint. Requires lat and lon filters to be set. Example: `../spots?sort=distance`
 
-# <a name="models"></a>Nested Models
+# <a name="nestedmodels"></a>Nested Models
 You can NOT query or retreive these entities alone. You will only get them as nested and included relationships in other entities.
 
-## <a name="content"></a>Style
-* Type: **styles**
-
-Style entities contain all styling information of the customers System.
-
-### Attributes
-* **foreground-color** - (String) HEX color.  
-* **background-color** - (String) HEX color.
-* **highlight-color** - (String) HEX color.
-* **chrome-header-color** - (String, optional) HEX color.
-* **icon** - (String, optional) base64 encoded image.
+## <a name="style"></a>Style
+* Type: **styles**contentoded image.
 * **map-pin** - (String, optional) base64 encoded image.
 
-## <a name="content"></a>ContentBlock
+## <a name="contentblock"></a>ContentBlock
 * Type: **contentblocks**
 
 ContentBlocks are the actual content of a content entity. They contain different properties to indicate what this block should look link-type
