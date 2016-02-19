@@ -174,4 +174,3 @@ and which information it should contain. Integration API only serves content blo
 * **video-url** - (String, optional) Url to an external video. Either to a file, a Youtube Video or a Vimeo Video. If this points to youtube or vimeo, id has to be extracted from the url to show a player playing that video. Only on block types VIDEO
 * **show-content-on-spotmap** - (bool, optional) Indicates if links to content should be shown on the spots on the map or not. Use "include_content=true" in spot query to get the spot<->content relation in query if this is set to true. Only on block type SPOTMAP
 * **alt-text** - (String, optional) Alternative text for images. Only on block type IMAGE
-v
