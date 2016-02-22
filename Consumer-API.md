@@ -36,23 +36,6 @@ This example shows how to get a specific spot entity by id using the enduser api
     "id": "6588702901927936|5086698882990080"
   }
 }
-
-
-{
-   "data": {
-     "relationships": {
-       "menu": {"data": {"type": "menus", "id": "6588702901927936"}},
-       "style": {"data": {"type": "styles", "id": "6588702901927936"}},
-       "setting": {"data": {"type": "settings", "id": "6588702901927936"}}
-     },
-     "attributes": {
-       "url": "http://pingeb.org",
-       "display-name": "Projekt Ingeborg"
-     },
-     "type": "systems",
-     "id": "6588702901927936"
-   }
-}
 ```
 
 # <a name="models"></a>Models
@@ -137,6 +120,51 @@ System entities represent the customer system created in xamoom with all its inf
 ####GET
 Because you can only retrieve the system of the given API Key, you can simply query without query parameters to get the system.
 
+## <a name="menu"></a>Menu
+* Type: menus
+* Path: /menus
+
+You can only retrieve the menu configuration of the system of the given API Key.
+
+### Relationships
+* **items** - (Content) Every menu item points to a content. (see -> [Content](#content))
+
+### Allowed HTTP Methods
+####GET
+Because you can only retrieve the menu of the system of the given API Key, you can only get the style via id, as given in the menu relationship of your system. So query for system first and use the relationships to get the menu.
+
+## <a name="style"></a>Style
+* Type: styles
+* Path: /styles
+
+You can only retrieve the style configuration of the system of the given API Key.
+
+### Attributes
+* **foreground-color** - (String) HEX foreground color.
+* **background-color** - (String) HEX background color.
+* **highlight-color** - (String) HEX highlight color.
+* **chrome-header-color** - (String, optional) HEX Chrome header color.
+* **icon** - (String, optional) base64 encoded system icon.
+* **map-pin** - (String, optional) base64 encoded custom map pin.
+
+### Allowed HTTP Methods
+####GET
+Because you can only retrieve the style of the system of the given API Key, you can only get the menu via id, as given in the style relationship of your system. So query for system first and use the relationships to get the style.
+
+## <a name="style"></a>Settings
+* Type: settings
+* Path: /settings
+
+You can only retrieve the settings configuration of the system of the given API Key.
+
+### Attributes
+* **app-id-google-play** - (String) Google Play App id associated with this system.
+* **app-id-itunes** - (String) Itunes App id associated with this system.
+
+### Allowed HTTP Methods
+####GET
+Because you can only retrieve the settings of the system of the given API Key, you can only get the settings via id, as given in the settings relationship of your system. So query for system first and use the relationships to get the settings.
+
 # <a name="nestedmodels"></a>Nested Models
 You can NOT query or retrieve these entities alone. You will only get them as nested and included relationships in other entities.
 
@@ -163,3 +191,16 @@ and which information it should contain. Integration API only serves content blo
 * **video-url** - (String, optional) Url to an external video. Either to a file, a Youtube Video or a Vimeo Video. If this points to youtube or vimeo, id has to be extracted from the url to show a player playing that video. Only on block types VIDEO
 * **show-content-on-spotmap** - (bool, optional) Indicates if links to content should be shown on the spots on the map or not. Use "include_content=true" in spot query to get the spot<->content relation in query if this is set to true. Only on block type SPOTMAP
 * **alt-text** - (String, optional) Alternative text for images. Only on block type IMAGE
+
+## <a name="marker"></a>Marker
+* Type: **markers**
+
+This is a very special entity. It represents markers assigned to certain spots. You will only get them as included relationships in spot queries if you set the query parameter "include_markers=true". This is useful to save spots including their markers and content to an offline storage. ONLY use that for that purpose!
+
+### Attributes
+* **qr** - (String) QR location identifier.
+* **nfc** - (String) NFC location identifier.
+* **ibacon-region-uid** - (String, optional) iBeacon region uid of a ibeacon location identifier.
+* **ibacon-major** - (String, optional) iBeacon major of a ibeacon location identifier.
+* **ibacon-minor** - (String, optional) iBeacon minor of a ibeacon location identifier.
+* **eddystone-url** - (String, optional) Eddystone URL of a Eddystone location identifier.
