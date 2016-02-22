@@ -10,8 +10,10 @@ Before starting to develop your own solution based on xamoom, you should ensure 
 * [Overall API Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Overall-API-concepts)
 
 ## Available APIs
-[Integration API](https://github.com/xamoom/xamoom.github.io/wiki/Integration-API)
+* [Integration API](https://github.com/xamoom/xamoom.github.io/wiki/Integration-API)
 This API can be used to integrate content managed in xamoom into other Content Management Systems, Websites or even Apps.
+* [Consumer API](https://github.com/xamoom/xamoom.github.io/wiki/Consumer-API)
+This API can be used to build custom web clients, apps or other location aware application on xamoom's infrastructure. For Android and iOS please consider using our SDKs, to make your work even easier.
 
 ## Mobile SDKs
 * [iOS SDK](https://github.com/xamoom/xamoom-ios-sdk)
