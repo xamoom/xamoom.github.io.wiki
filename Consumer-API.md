@@ -7,9 +7,13 @@ Before starting to develop something using this API, please also read our [Overa
 * [Models](#models)
     * [Content](#content)
     * [Spot](#spot)
-* [Nested Models](#nestedmodels)
+    * [System](#system)
+    * [Menu](#menu)
     * [Style](#style)
+    * [Settings](#settings)
+* [Nested Models](#nestedmodels)
     * [ContentBlock](#contentblock)
+    * [Marker](#marker)
 
 # <a name="endpoints"></a>API Endpoint
 `https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/consumer/`
@@ -151,7 +155,7 @@ You can only retrieve the style configuration of the system of the given API Key
 ####GET
 Because you can only retrieve the style of the system of the given API Key, you can only get the menu via id, as given in the style relationship of your system. So query for system first and use the relationships to get the style.
 
-## <a name="style"></a>Settings
+## <a name="settings"></a>Settings
 * Type: settings
 * Path: /settings
 
