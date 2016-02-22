@@ -6,6 +6,7 @@
 
 # APIs
 * [Integration API](https://github.com/xamoom/xamoom.github.io/wiki/Integration-API)
+* [Consumer API](https://github.com/xamoom/xamoom.github.io/wiki/Consumer-API)
 
 # Mobile SDKs
 * [iOS SDK](https://github.com/xamoom/xamoom-ios-sdk)
