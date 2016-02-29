@@ -8,7 +8,7 @@ API-ENDPOINT-URL followed by the model you want to access. After that follows ei
 ## Example
 Getting a content entity by id via Integration API.
 
-`GET https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/integration/contents/A-VALID-CONTENT-ID`
+`GET https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/integration/contents/A-VALID-CONTENT-ID?lang=de`
 
  * API-ENDPOINT-URL for Integration API -> https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/integration/
  * followed by Model -> contents
@@ -18,7 +18,13 @@ Getting a content entity by id via Integration API.
 All API calls require a valid API key bound to an active system. The API key has to be sent in ** Apikey ** HTTP Header of each and every request.
 
 ## Example
-`curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/integration/contents/A-VALID-CONTENT-ID`
+`curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/integration/contents/A-VALID-CONTENT-ID?lang=de`
+
+# <a name="languages"></a>Selecting a language
+There is a special url query parameter to select a langauge. This is very important for integration and enduser API. Please always include this "lang" parameter in all your calls to these APIs. This tells the backend in which language you would like to recieve the data. If the item is available in the desired language it will be served to you in this language, otherwise you'll get the item in the system default language. This language value should be taken from the user's device language settings.
+
+## Example
+`curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/integration/contents/A-VALID-CONTENT-ID?lang=de`
 
 # <a name="queries"></a>Queries
 ## Filtering
