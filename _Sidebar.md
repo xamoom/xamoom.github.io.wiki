@@ -16,6 +16,7 @@
 * [pingeb.org iOS App](https://github.com/xamoom/xamoom-pingeborg-ios)
 * [pingeb.org Android App](https://github.com/xamoom/xamoom-pingeborg-android)
 * [xamoom Wordpress Plugin](https://github.com/xamoom/xamoom-wordpress)
+* [xamoom Joomla Plugin](https://github.com/xamoom/xamoom-joomla)
 
 # Other Open Source Projects
 * [xamoom-janus](https://github.com/xamoom/xamoom-janus) - A Python json:api module
