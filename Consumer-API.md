@@ -16,12 +16,12 @@ Before starting to develop something using this API, please also read our [Overa
     * [Marker](#marker)
 
 # <a name="endpoints"></a>API Endpoint
-`https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/consumer/`
+`https://xamoom-cloud.appspot.com/_api/v2/consumer/`
 
 # <a name="example"></a>Example
 This example shows how to get a specific spot entity by id using the enduser api.
 
-`curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/consumer/spots/A-VALID-SPOT-ID"`
+`curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://xamoom-cloud.appspot.com/_api/v2/consumer/spots/A-VALID-SPOT-ID"`
 
 ```json
 {
