@@ -12,12 +12,12 @@ Before starting to develop something using this API, please also read our [Overa
     * [ContentBlock](#contentblock)
 
 # <a name="endpoints"></a>API Endpoint
-`https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/integration/`
+`https://xamoom-cloud.appspot.com/_api/v2/integration/`
 
 # <a name="example"></a>Example
 This example shows how to get a specific content entity by id using the integration api.
 
-`curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://xamoom-api-dot-xamoom-cloud.appspot.com/_api/v2/integration/contents/A-VALID-CONTENT-ID"`
+`curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://xamoom-cloud.appspot.com/_api/v2/integration/contents/A-VALID-CONTENT-ID"`
 
 ```json
 {
