@@ -9,3 +9,6 @@ The app we build for you is configured to check for a presence of additional fil
 
 # Placement of the custom.css
 The `custom.css` should be located in the `assets/` directory of the app. Let's assume your app is served from within the `/public_html/` directory. The absolute path to the `custom.css` would be as follows: `/public_html/assets/custom.css`.
+
+Please make sure you keep a backup of the `custom.css` file. In a case it is us who does the app shipment on your behalf, our deployment scripts do not override the custom.css file. However, the devil never sleep :)
+
