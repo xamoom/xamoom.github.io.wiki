@@ -72,7 +72,7 @@ The header menu icon is a SVG image, thus CSS for SVG elements apply:
 
 ## Content-blocks
 
-### Audio player
+### Audio player (audio block)
 A very common demand from our customers is adjusting background color of the audio player to fit their corporate identity.
 
     .audio-block {
@@ -93,17 +93,37 @@ As well as the tracker itself has a dedicated color:
 
 ### Link blocks
 All link blocks can be targeted using the `link-block` class.
-We distinguish 17 link-block types that are determined by their additional CSS class that follows the `link-block` class:
-* .link-block.amazon
-* .link-block.amazon
-* .link-block.amazon
-* .link-block.amazon
-* .link-block.amazon
-* .link-block.amazon
-* .link-block.amazon
-* .link-block.amazon
-* .link-block.amazon
-* .link-block.amazon
-* .link-block.amazon
-* .link-block.amazon
-* .link-block.amazon
+We distinguish 17 link-block types that are determined by their additional CSS class that follows the `link-block` class. This can be used in the custom.css file as follows:
+
+    .link-block.amazon { background-color: red }
+    .link-block.mail { background-color: red }
+    .link-block.facebook { background-color: red }
+    .link-block.flickr { background-color: red }
+    .link-block.google-plus { background-color: red }
+    .link-block.google-maps { background-color: red }
+    .link-block.itunes { background-color: red }
+    .link-block.itunes-app { background-color: red }
+    .link-block.linkedin { background-color: red }
+    .link-block.soundcloud { background-color: red }
+    .link-block.spotify { background-color: red }
+    .link-block.phone { background-color: red }
+    .link-block.twitter { background-color: red }
+    .link-block.web { background-color: red }
+    .link-block.wikipedia { background-color: red }
+    .link-block.youtube { background-color: red }
+    .link-block.instagram { background-color: red }
+
+### Download block
+There are 2 download-blocks that an enduser can take advantage of when saving a new contact or an event entry to his calendar - `vcard` or `ical`: 
+
+    .download-block.vcard { background-color: red }
+    .download-block.ical { background-color: red }
+
+### E-book block
+Regardless of the file type, E-book blocks can be targeted using the combination of `download-block` & `ebook` class:
+
+    .download-block.ebook { background-color: red }
+
+# Conclusion
+If you feel that it would be nicer to provide more granular structure in order to target further elements/sections of the page, feel free to contact us at [support [at] xamoom.com](mailto:deb@empirerecords.biz)
+
