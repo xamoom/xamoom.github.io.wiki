@@ -125,5 +125,7 @@ Regardless of the file type, E-book blocks can be targeted using the combination
     .download-block.ebook { background-color: red }
 
 # Conclusion
-If you feel that it would be nicer to provide more granular structure in order to target further elements/sections of the page, feel free to contact us at [support [at] xamoom.com](mailto:deb@empirerecords.biz)
+If you feel that it would be nicer to provide more granular structure in order to target further elements/sections of the page, feel free to contact us at [support [at] xamoom.com](mailto:deb@empirerecords.biz). Our product undergoes modifications on a regular basis, hence we would like to kindly ask you for understanding if the documentation is out-of-date and letting us know about any inconsistencies you may find. Thank you a lot!
+
+Developed in Austria with <3
 
