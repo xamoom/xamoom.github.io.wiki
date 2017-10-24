@@ -7,16 +7,6 @@ Every Mobile Web Plus app is provided with default Cascading Styles (CSS) styles
 ## Affected platforms
 CSS styling, as described here, influences look-and-feel of your Mobile Web Plus app exclusively. Native apps are not affected.
 
-## Where to put my styles?
-The app we build for you is configured to check for a presence of additional file `custom.css` on the fly. All your custom rules should be written in this file so that they are picked by the app. 
-
-## Placement of the custom.css
-The `custom.css` should be located in the `assets/` directory of the app. Let's assume your app is served from within the `/public_html/` directory. The absolute path to the `custom.css` would be as follows: `/public_html/assets/custom.css`.
-
-## Backup
-Please make sure you keep a backup of the `custom.css` file. In a case it is us who does the app shipment on your behalf, our deployment scripts do not override the `custom.css`. However, the devil never sleeps ;-)
-
-# Styling
 ## In-CMS styling
 The xamoom location-based CMS enables to adjust basic styles on the [System - Style](https://xamoom.net/system/style) which you can access after you log in. 
 
@@ -26,6 +16,78 @@ At the moment there are 4 aspects that can be manipulated directly:
 * Link color and
 * Chrome-header color.
 These styles are applied on the fly by us, if you need to change them, the CMS is the best place is to do it.
+The advantage of this functionality is that these changes are applied platform-wide, including native apps, too.
 
 More information about system-wide styling can be found in our [Manual.](https://my.xamoom.com/hilfe-lernen/handbuch/03-ein-kurzer-rundgang/).
+
+## Where to put my CSS styles?
+The app we build for you is configured to check for a presence of additional file `custom.css` on the fly. All your custom rules should be written in this file so that they are picked by the app. 
+
+## Placement of the custom.css
+The `custom.css` should be located in the `assets/` directory of the app. Let's assume your app is served from within the `/public_html/` directory. The absolute path to the `custom.css` would be as follows: `/public_html/assets/custom.css`.
+
+## Backup
+Please make sure you keep a backup of the `custom.css` file. In a case it is us who does the app shipment on your behalf, our deployment scripts do not override the `custom.css`. However, the devil never sleeps ;-)
+
+# Applying CSS rules
+In this section we will demonstrate adjustments of the most common elements one might want to change.
+
+## Overall styling
+
+### Font
+Import the external font file and apply its respective font-family attribute to the `<body>` element if you want to influence all texts of the system.    
+
+    @import url('http://fonts.googleapis.com/css?family=Kalam');
+    
+    body {
+        font-family: 'Kalam', serif;
+    }
+
+## Header
+
+### Logo
+Margins do not suit you? Would you like to quickly create a thin black border around your logo?
+
+    .brand-image {
+        margin-top: 10px;        // default
+        height: 30px;            // default
+        float: left;             // default
+        margin-right: 15px;      // default
+        border: 1px solid black; // new, for example black border
+    }
+
+### System name
+Not recommended, but system name might be hidden using this line of code:
+
+    .brand-name {
+        display: none; // hide the system name!
+    }
+
+### The menu (burger) icon
+The header menu icon is a SVG image, thus CSS for SVG elements apply:
+
+    .mobile-menu-icon svg {
+        fill: red; // red coloring, whohoo
+    }
+
+## Content-blocks
+
+### Audio player
+A very common demand from our customers is adjusting background color of the audio player to fit their corporate identity.
+
+    .audio-block {
+        background-color: #aabbcc; // new background color of the audio player, the default: #fe0;
+    }
+
+Keep in mind that the section showing actual position of the track has a background, too: 
+
+    .audio-block .track-position-container {
+        background-color: black; // position tracker has now black background
+    }
+
+As well as the tracker itself has a dedicated color: 
+
+    .audio-block .track-position-container .hatched {
+        background-color: white; // and white progress indicator
+    }
 
