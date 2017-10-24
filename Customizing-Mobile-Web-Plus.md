@@ -91,3 +91,19 @@ As well as the tracker itself has a dedicated color:
         background-color: white; // and white progress indicator
     }
 
+### Link blocks
+All link blocks can be targeted using the `link-block` class.
+We distinguish 17 link-block types that are determined by their additional CSS class that follows the `link-block` class:
+* .link-block.amazon
+* .link-block.amazon
+* .link-block.amazon
+* .link-block.amazon
+* .link-block.amazon
+* .link-block.amazon
+* .link-block.amazon
+* .link-block.amazon
+* .link-block.amazon
+* .link-block.amazon
+* .link-block.amazon
+* .link-block.amazon
+* .link-block.amazon
