@@ -59,7 +59,7 @@ Margins do not suit you? Would you like to quickly create a thin black border ar
 ### System name
 Not recommended, but system name might be hidden using this line of code:
 
-    .brand-name {
+    .brand .brand-name {
         display: none; /* hide the system name! */
     }
 
