@@ -12,6 +12,9 @@
 * [iOS SDK](https://github.com/xamoom/xamoom-ios-sdk)
 * [Android SDK](https://github.com/xamoom/xamoom-android-sdk)
 
+# Web CSS
+* [Customizing the Look & Feel](https://github.com/xamoom/xamoom.github.io/wiki/Customizing-Mobile-Web-Plus)
+
 # Reference Implementations
 * [pingeb.org iOS App](https://github.com/xamoom/xamoom-pingeborg-ios)
 * [pingeb.org Android App](https://github.com/xamoom/xamoom-pingeborg-android)
