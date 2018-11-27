@@ -24,4 +24,21 @@ Contentblocks are devlivered in **included** with the same ids as in **relations
 * **blocks** - (Array<ContentBlock>) Not-Sorted List of ContentBlocks of this content. (see -> [ContentBlock](#contentblock)) TODO
 * **spot** - (Spot, optional) The spot that was used to access this content. Only given if this content was found via geofencing. (see -> [Spot](#spot)) TODO
 * **related-spot** - (Spot, optional) A spot that is somehow related to this content. Only given if the user has activated that feature and also uses it on this content item. (see -> [Spot](#spot)) TODO
-    
+
+## Query Filters
+* **location-identifier** - Query for a content that is currently assigned to a spot via a marker's location-identifier. `../contents?filter[location-identifier]=asd345`
+* **lat** - Latitude of center point for geofence search. Example: `../spots?filter[lat]=46.14`
+* **lon** - Longitude of center point for geofence search. Example: `../spots?filter[lon]=14.112`
+* **radius** - Radius in meters for geofence search. Only works if lat and lon are also set. Example: `../spots?filter[radius]=500`
+* **name** - Fulltext search in names and tags. Example: `../contents?filter[name]=Awesome`
+* **tags** - Search content items having given tags. Example: `../contents?filter[tags]=['tag1','tag2']`
+* **created-from** - Search for content items that were created after given date (as ISO8601 date UTC). Example: `../contents?filter[created-from]=2017-05-25T17:26:01Z`
+* **created-to** - Search for content items that were created before given date (as ISO8601 date UTC). Example: `../contents?filter[created-to]=2017-05-25T17:26:01Z`
+* **meta-from-datetime** - Search for content items that have the meta timestamp from set to a date before given date (as ISO8601 date UTC). Example: `../contents?filter[meta-from-datetime]=2017-05-25T17:26:01Z`
+* **meta-to-datetime** - Search for content items that have the meta timestamp to set to a date after given date (as ISO8601 date UTC). Example: `../contents?filter[meta-to-datetime]=2017-05-25T17:26:01Z`
+* **related-spot** - Search for content items that have set their related spot to the given one. Example: `../contents?filter[related-spot]=123
+
+**Allowed Sort Expressions:**
+* **name** - Internal name of content entity. Example: `../contents?sort=name`
+* **created-at** - Creation date. Example: `../contents?sort=created-at`
+* **updated-at** - Last update date. Example: `../contents?sort=updated-at`
