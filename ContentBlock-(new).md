@@ -28,6 +28,8 @@ Even though Contentblocks have an idea they can not be retrieved by id or any ot
 * **copyright_text** - (String) Copyright text for images. Only relevant for block type 3.
 
 ## <a name="block_types"></a>Block Types
+### 0 - Text
+A simple text block. Containing a title, which is something like a headline in most cases, and text, which can contain simple html.
 
 ## <a name="example"></a> Example ContentBlock Response
 (see -> [content] TODO)
