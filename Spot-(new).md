@@ -14,6 +14,7 @@ Spot entities contain all information of a spot in xamoom. They either identify 
 * **description** - (String) Localized description of this spot
 * **image** - (String, optional) Image url of this spot
 * **category** - (Int, optional) category of this spot. (see -> [supported categories] TODO)
+* **location** - (Dict) Dictionary containing "lat" and "lon".
 * **tags** - (Array<String>, optional) List of this spot's tags
 * **custom-meta** - (Array<KeyValuePair>, optional) A language-independent list of Key-Value-Pairs with customer specific information about this object.
 * **created-at** - (String, iso8601) ISO8601 formated date at which this content was created
@@ -21,8 +22,8 @@ Spot entities contain all information of a spot in xamoom. They either identify 
 
 ## <a name="relationships"></a>Relationships
 * **system** - (System) The realtionship to the system this spot belongs to. (see -> [System](#system)) TODO
-* **content** - (Content) The realtionship to the content attached to this spot. Only available if you query for spots, or a single spot by id, using the query paramter `include_content=true` (see -> [Content](#content)) TODO
-* **markers** - (Marker) A list of all markers attached to this spot. Only available if you query for spots, or a single spot by id, using the query paramter `include_markers=true` (see -> [MArker](#marker)) TODO
+* **content** - (Content) The realtionship to the content attached to this spot. Only available if you query for spots using the query parameter `include_content=true` (see -> [Content](#content)) TODO
+* **markers** - (Marker) A list of all markers attached to this spot. Only available if you query for spots using the query parameter `include_markers=true` (see -> [MArker](#marker)) TODO
 
 ## <a name="query_filters"></a>Query Filters
 * **lat** - Latitude of center point for geofence search. Only works if radius and lon are also set. Example: `../spots?filter[lat]=46.14`
@@ -46,82 +47,61 @@ Spot entities contain all information of a spot in xamoom. They either identify 
 ```json
 {
 	"data": {
-		"id": "123", 
-		"type": "contents", 
-		"attributes": {
-			"language": "en", 
-			"languages": ["de","en"], 
-			"display-name": "My Test Page", 
-			"description": "This is ther excerpt of this test page.", 
-			"cover-image-url": "https://xamoom.com/wp-content/uploads/2017/03/x200.png", 
-			"category": 49, 
-			"tags": ["TEST","DEMO"], 
-			"custom-meta": [
-				{"key": "custome-field", "value": "custom value"},
-				{"key": "custome-field-nr2", "value": "custom value number 2"}
-			],
-			"social-sharing-url": "https://please.share.this.url.com", 
-			"created-at": "2016-12-11T19:19:38Z", 
-			"updated-at": "2018-10-11T17:53:40Z",
-			"meta-datetime-from": "2018-24-12T19:19:38Z", 
-			"meta-datetime-to": "2018-26-12T17:53:40Z"
-		}, 
-		"relationships": {
-			"blocks": {
-					"data": [
-						{"type": "contentblocks", "id": "789"},
-						{"type": "contentblocks", "id": "7892"}
-					]
+			"id": "2337", 
+			"type": "spots", 
+			"attributes": {
+				"name": "Test Spot", 
+				"description": "",
+				"image" : "https://xamoom.com/wp-content/uploads/2017/03/x200.png",
+				"category": 38, 
+				"location": {
+					"lat": 46.62396816134571, 
+					"lon": 14.307915074241464
+				},
+				"tags": ["SOMETAG1", "ANOTHERTAG"], 
+				"custom-meta": [
+					{"key": "custome-field", "value": "custom value"},
+					{"key": "custome-field-nr2", "value": "custom value number 2"}
+				],
+				"created-at": "2015-04-07T20:14:23Z", 
+				"updated-at": "2018-10-14T17:40:34Z"
 			}, 
-			"system": {
-				"data": {
-					"type": "systems", 
-					"id": "456"
-				}
-			},
-			"spot": {
-				"data": {
-					"type": "spots", 
-					"id": "135"
-				}
-			},
-			"related-spot": {
-				"data": {
-					"type": "spots", 
-					"id": "246"
+			"relationships": {
+				"content": {
+					"data": {
+						"type": "contents", 
+						"id": "123"
+					}
+				}, 
+				"markers": {
+					"data": [
+							{
+								"type": "markers", 
+								"id": "def12"
+							}
+						]
+				},
+				"system": {
+					"data": {
+						"type": "systems", 
+						"id": "305"
+					}
 				}
 			}
-		}
-	}, 
+	},
 	"included": [
-		{
-			"id": "789", 
-			"type": "contentblocks", 
-			"attributes": {
-				"block-type": 0, 
-				"content-id": "None", 
-				"content-list-sort-asc": false, 
-				"content-list-tags": [], 
-				"is-public": true, 
-				"should-show-content-on-spotmap": false, 
-				"spot-map-tags": [], 
-				"text": "<p>This text can contain HTML.</p>", 
-				"title": "This is a text block, because block-type == 0."
+			{
+				"id": "def12", 
+				"type": "markers", 
+				"attributes": {
+					"custom-marker-id": "something", 
+					"eddystone-url": "abc123", 
+					"ibeacon-major": 52414, 
+					"ibeacon-minor": 9777, 
+					"nfc": "tbxuk5r8wi4c", 
+					"qr": "def12"
+				}
 			}
-		}, 
-		{
-			"id": "7892", 
-			"type": "contentblocks", 
-			"attributes": {
-				"block-type": 6, 
-				"content-id": "680", 
-				"content-list-sort-asc": false, 
-				"content-list-tags": [], 
-				"is-public": true, 
-				"should-show-content-on-spotmap": false, 
-				"spot-map-tags": []
-			}
-		}
 	]
 }
 ```
