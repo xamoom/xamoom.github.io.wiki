@@ -4,7 +4,7 @@
 Content entities contain all information of a page created in xamoom. Their content blocks are related entities and will only be included if you query for a content entity by id. Via the API you can only retrieves published content entities.
 Contentblocks are devlivered in **included** with the same ids as in **relationships** of the content.
 
-* [Attributes](#attributes)">
+* [Attributes](#attributes)
 * [Relationships](#relationships)
 * [Query Filters](#query_filters)
    *[Allowed Sort Expressions](#sort)
