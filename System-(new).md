@@ -11,7 +11,6 @@ System entities contain all information of the customer's system of the used API
 
 ## <a name="attributes"></a>Attributes
 * **display-name** - (String) Localized name of this System
-* **description** - (String) Localized description (excerpt) of this content
 * **url** - (String) Url of the website of this System
 * **language** - (String) the default language of this System (see -> [Available language](#avasilable languages)) TODO
 * **web-client-url** - (String, optional) The url of the mobile xamoom web client. Only available if it exists.
