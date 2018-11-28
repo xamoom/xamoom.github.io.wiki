@@ -15,7 +15,7 @@ Even though Contentblocks have an idea they can not be retrieved by id or any ot
 * **artists** - (String) Localized artist string of this content block. Only relevant for block type 1.
 * **file-id** - (String) Url of the attached file (image, audio, ...). Only relevant for block type 1, 3, 5 and 8.
 * **soundcloud-url** - (String) Url of the soundcloud page that should be used to show a soundcloud player here. Only relevant for block type 7.
-* **link-type** - (Int) Defines which kind of link this link block contains. Only relevant for block type 4. (see -> [link types] TODO)
+* **link-type** - (Int) Defines which kind of link this link block contains. Only relevant for block type 4. (see -> [Link Types](#link_types))
 * **link-url** - (String) Url of this link block. Only relevant for block type 3 and 4.
 * **download-type** - (Int) Defines which kind of file this download block contains. Only relevant for block type 8. (see -> [download types] TODO)
 * **spot-map-tags** - (Array<String>) Tags used to query for the spots that should be shown on this map. Only relevant for block type 9.
@@ -54,6 +54,46 @@ This content block also contains a title, which is used to describe this map, an
 You will never receive this kind of content block via this API. Instead you will any other content blocks of a referenced content item at this position. So just ignore it, you will simply get content blocks here like they were a part of this page.
 ### 11 - Content List
 This block is used to show a list of references to other content items. It works similar to the Spot Map block. It contains tags in the "content-list-tags" field, which you need to query for content (see -> [content] TODO) and show them as a list at this position. It also contains a field "content-list-page-size", which defines the page size for your query and a flag "content-list-sort-asc", which indicates if it should be sorted ASC or DESC. This also means that you should let the user manually load the next page, using something like a "load more" button until the query has returned all results.
+
+## <a name="link_types"></a>Link Types
+### 0 - Facebook
+Indicates that link points to Facebook. Style it accordingly.
+### 1 - Twitter
+Indicates that link points to Twitter. Style it accordingly.
+### 2 - Web
+Indicates that link points to a common web site. Style it accordingly.
+### 3 - Shopping
+Indicates that link points to a web shop. Style it accordingly.
+### 4 - Wikipedia
+Indicates that link points to Wikipedia. Style it accordingly.
+### 5 - LinkedIn
+Indicates that link points to LinkedIn. Style it accordingly.
+### 6 - Flickr
+Indicates that link points to Flickr. Style it accordingly.
+### 7 - Soundcloud
+Indicates that link points to Soundcloud. Style it accordingly.
+### 8 - iTunes
+Indicates that link points to iTunes. Style it accordingly.
+### 9 - Youtube
+Indicates that link points to Youtube. Style it accordingly.
+### 10 - Google Plus
+Indicates that link points to Google Plus. Style it accordingly. (or ignore it, since it isn't really a thing anymore, ...)
+### 11 - Telephone
+Indicates that link contains a telephone number link. Style it accordingly and try to use it to open a dialer if possible (example: tel:12345).
+### 12 - Email
+Indicates that link contains an email link. Style it accordingly and try to use it to open an email app if possible (example: mailto:me@youknow.com).
+### 13 - Spotify
+Indicates that link points to Spotify. Style it accordingly.
+### 14 - Google Maps
+Indicates that link points to Google Maps. Style it accordingly.
+### 15 - iTunes App
+Indicates that link points to an App in the iOS App Store. Style it accordingly.
+### 16 - Google Play
+Indicates that link points to an App in the Android Google Play Store. Style it accordingly.
+### 17 - Windows Store
+Indicates that link points to an App in the Windows App Store. Style it accordingly.
+### 18 - Instagram
+Indicates that link points to Instagram. Style it accordingly.
 
 ## <a name="example"></a> Example ContentBlock Response
 (see -> [content] TODO)
