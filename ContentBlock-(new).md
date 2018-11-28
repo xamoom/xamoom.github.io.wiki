@@ -3,7 +3,11 @@
 ContentBlock entities represent a part of a page. They can have various different types with different data. A content block can be as simple as a text block, containing title and text, or as complex as a spotmap block, containing tags, which require the client to do a second API call to query for spots witrh this tags and then display a map with the spots retrieved by the second call.
 Even though Contentblocks have an idea they can not be retrieved by id or any other query. You can only get contentblocks as part of a content response.
 
-## Attributes
+* [Attributes](#attributes)
+* [Block Types](#block_types)
+* [Example Content Response](#example)
+
+## <a name="attributes"></a>Attributes
 * **block_type** - (Int) Specifies which type of content this block contains. (see -> [block types] TODO)
 * **public** - (Bool) If false, this contentblock should be ignored on not mobile platforms.
 * **title** - (String) Localized title of this content block. Relevant for all block types except for 6. On block type 3 (image) this should be used as image caption.
@@ -23,7 +27,7 @@ Even though Contentblocks have an idea they can not be retrieved by id or any ot
 * **alt_text** - (String) Alt-Text for images. Only relevant for block type 3.
 * **copyright_text** - (String) Copyright text for images. Only relevant for block type 3.
 
-## Block Types
+## <a name="block_types"></a>Block Types
 
-## Example Content Response
+## <a name="example"></a> Example ContentBlock Response
 (see -> [content] TODO)
