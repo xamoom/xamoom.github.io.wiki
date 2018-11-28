@@ -5,6 +5,8 @@ Even though Contentblocks have an idea they can not be retrieved by id or any ot
 
 * [Attributes](#attributes)
 * [Block Types](#block_types)
+* [Link Types](#link_types)
+* [Download Types](#download_types)
 * [Example Content Response](#example)
 
 ## <a name="attributes"></a>Attributes
@@ -17,7 +19,7 @@ Even though Contentblocks have an idea they can not be retrieved by id or any ot
 * **soundcloud-url** - (String) Url of the soundcloud page that should be used to show a soundcloud player here. Only relevant for block type 7.
 * **link-type** - (Int) Defines which kind of link this link block contains. Only relevant for block type 4. (see -> [Link Types](#link_types))
 * **link-url** - (String) Url of this link block. Only relevant for block type 3 and 4.
-* **download-type** - (Int) Defines which kind of file this download block contains. Only relevant for block type 8. (see -> [download types] TODO)
+* **download-type** - (Int) Defines which kind of file this download block contains. Only relevant for block type 8. (see -> [Download Types](#download_types))
 * **spot-map-tags** - (Array<String>) Tags used to query for the spots that should be shown on this map. Only relevant for block type 9.
 * **content-list-tags** - (Array<String>) Tags used to query for the content items that should be shown here as a list. Only relevant for block type 11.
 * **content-list-sort-asc** - (Bool) Specifies if the content list should be sorted asc or not. Only relevant for block type 11.
@@ -38,7 +40,7 @@ This block contains a url in the "video-url" field, which can either point to Yo
 ### 3 - Image
 This block contains the url of an image in the "file_id" field. It also has a "title", which is used as image caption, an "alt-text", which of course is used as alt-text for this image, a "link-url", which is used to redirect the user to a specific url, if the image is clicked, a "copyright", which contains the copyright information for this image and also a filed "scale-x", which defines the width in percent, relative to the current device width, for the image.
 ### 4 - Link
-This block contains a url in the "link-url" field, which is the target of this link. It also contains a "title" and "text", which are used to describe this link and also a "link_type", which defines what kind of link this is. (see -> [link types] TODO)
+This block contains a url in the "link-url" field, which is the target of this link. It also contains a "title" and "text", which are used to describe this link and also a "link_type", which defines what kind of link this is. (see -> [Link Types](#link_types))
 ### 5 - Ebook
 This block contains the url of a PDF, Ebup or Mobi file in the "file-id" field. This file should be downloaded to the user's device, if he interacts with the content block.  It also contains a "title" and "text", which are used to describe this ebook.
 ### 6 - Content
@@ -46,7 +48,7 @@ This block contains the id of a referenced content (page) in the field "content-
 ### 7 - Soundcloud
 This block contains the url of the soundcloud page that should be used to show a soundcloud player here.  It also contains a "title", which is used to describe this soundcloud track.
 ### 8 - Download
-This block contains the url of a vCard or iCal file in the "file-id" field. This file should be downloaded to the user's device, if he interacts with the content block.  It also contains a "title" and "text", which are used to describe this download as well as a "download-type" (see -> [download_types] TODO), which is used to show the user what kind of file this is.
+This block contains the url of a vCard or iCal file in the "file-id" field. This file should be downloaded to the user's device, if he interacts with the content block.  It also contains a "title" and "text", which are used to describe this download as well as a "download-type" (see -> [Download Types](#download_types)), which is used to show the user what kind of file this is.
 ### 9 - Spotmap
 This block is used to show the user a map of spots. It is totally up to you, which kind of map you use to do so. The block contains a field "spot-map-tags", which contains the tags you need to query for spots (see -> [spots] TODO). The result of this query are the spots, which you should display on this map. Keep in mind that the result of this query can have several pages, which means you have to keep loading spots until you got all of them.
 This content block also contains a title, which is used to describe this map, and the "should-show-content-on-spotmap" flag, which if true, indicates, that you should also display information about and maybe a way to get to the content that is attached to each spot on the map.
@@ -94,6 +96,14 @@ Indicates that link points to an App in the Android Google Play Store. Style it 
 Indicates that link points to an App in the Windows App Store. Style it accordingly.
 ### 18 - Instagram
 Indicates that link points to Instagram. Style it accordingly.
+
+## <a name="download_types"></a>Download Types
+### 0 - VCF
+Indicates that this file is a vCard. Style it accordingly.
+### 1 - iCal
+Indicates that this file is an iCal file. Style it accordingly.
+### 2 - GPX
+Indicates that this file is a GPX file. Style it accordingly.
 
 ## <a name="example"></a> Example ContentBlock Response
 (see -> [content] TODO)
