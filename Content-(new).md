@@ -42,3 +42,8 @@ Contentblocks are devlivered in **included** with the same ids as in **relations
 * **name** - Internal name of content entity. Example: `../contents?sort=name`
 * **created-at** - Creation date. Example: `../contents?sort=created-at`
 * **updated-at** - Last update date. Example: `../contents?sort=updated-at`
+
+## Example Content Response
+```json
+{"data": "woot"}
+```
