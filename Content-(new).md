@@ -4,7 +4,7 @@
 Content entities contain all information of a page created in xamoom. Their content blocks are related entities and will only be included if you query for a content entity by id. Via the API you can only retrieves published content entities.
 Contentblocks are devlivered in **included** with the same ids as in **relationships** of the content.
 
-### Attributes
+## Attributes
 * **language** - (String) Language of this content
 * **languages** - (Array<String>) List of languages this content is available in
 * **display-name** - (String) Localized title of this content
@@ -19,7 +19,7 @@ Contentblocks are devlivered in **included** with the same ids as in **relations
 * **meta-datetime-from** - (String, iso8601) ISO8601 formated date which indicates when this content is relevant. This is mostly used for events.
 * **meta-datetime-to** - (String, iso8601) ISO8601 formated date which indicates when this content is relevant. This is mostly used for events.
 
-### Relationships
+## Relationships
 * **system** - (System) The system this spot belongs to. (see -> [System](#system)) TODO
 * **blocks** - (Array<ContentBlock>) Not-Sorted List of ContentBlocks of this content. (see -> [ContentBlock](#contentblock)) TODO
 * **spot** - (Spot, optional) The spot that was used to access this content. Only given if this content was found via geofencing. (see -> [Spot](#spot)) TODO
@@ -38,7 +38,7 @@ Contentblocks are devlivered in **included** with the same ids as in **relations
 * **meta-to-datetime** - Search for content items that have the meta timestamp to set to a date after given date (as ISO8601 date UTC). Example: `../contents?filter[meta-to-datetime]=2017-05-25T17:26:01Z`
 * **related-spot** - Search for content items that have set their related spot to the given one. Example: `../contents?filter[related-spot]=123
 
-**Allowed Sort Expressions:**
+### Allowed Sort Expressions:
 * **name** - Internal name of content entity. Example: `../contents?sort=name`
 * **created-at** - Creation date. Example: `../contents?sort=created-at`
 * **updated-at** - Last update date. Example: `../contents?sort=updated-at`
