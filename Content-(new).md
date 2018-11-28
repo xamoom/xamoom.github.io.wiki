@@ -4,7 +4,13 @@
 Content entities contain all information of a page created in xamoom. Their content blocks are related entities and will only be included if you query for a content entity by id. Via the API you can only retrieves published content entities.
 Contentblocks are devlivered in **included** with the same ids as in **relationships** of the content.
 
-## Attributes
+* [Attributes](#attributes)">
+* [Relationships](#relationships)
+* [Query Filters](#query_filters)
+   *[Allowed Sort Expressions](#sort)
+* [Example Content Response](#example)
+
+## <a name="attributes"></a>Attributes
 * **language** - (String) Language of this content
 * **languages** - (Array<String>) List of languages this content is available in
 * **display-name** - (String) Localized title of this content
@@ -19,13 +25,13 @@ Contentblocks are devlivered in **included** with the same ids as in **relations
 * **meta-datetime-from** - (String, iso8601, optional) ISO8601 formated date which indicates when this content is relevant. Only available if event package is activated.
 * **meta-datetime-to** - (String, iso8601, optional) ISO8601 formated date which indicates when this content is relevant. Only available if event package is activated.
 
-## Relationships
+## <a name="relationships"></a>Relationships
 * **system** - (System) The realtionship to the system this content belongs to. (see -> [System](#system)) TODO
 * **blocks** - (Array<ContentBlock>) Sorted List of ContentBlock relationships of this content. The content block entities are delivered in **included** (see -> [ContentBlock](#contentblock)) TODO
 * **spot** - (Spot, optional) The spot that was used to access this content. Only given if this content was found via geofencing. (see -> [Spot](#spot)) TODO
 * **related-spot** - (Spot, optional) A spot that is somehow related to this content. Only given if the user has activated the event package feature and also uses it on this content item. (see -> [Spot](#spot)) TODO
 
-## Query Filters
+## <a name="query_filters"></a>Query Filters
 * **location-identifier** - Query for a content that is currently assigned to a spot via a marker's location-identifier. `../contents?filter[location-identifier]=asd345`
 * **lat** - Latitude of center point for geofence search. Example: `../contents?filter[lat]=46.14`
 * **lon** - Longitude of center point for geofence search. Example: `../contents?filter[lon]=14.112`
@@ -38,12 +44,12 @@ Contentblocks are devlivered in **included** with the same ids as in **relations
 * **meta-to-datetime** - Search for content items that have the meta timestamp to set to a date after given date (as ISO8601 date UTC). Example: `../contents?filter[meta-to-datetime]=2017-05-25T17:26:01Z`
 * **related-spot** - Search for content items that have set their related spot to the given one. Example: `../contents?filter[related-spot]=123
 
-### Allowed Sort Expressions:
+### <a name="sort"></a>Allowed Sort Expressions
 * **name** - Internal name of content entity. Example: `../contents?sort=name`
 * **created-at** - Creation date. Example: `../contents?sort=created-at`
 * **updated-at** - Last update date. Example: `../contents?sort=updated-at`
 
-## Example Content Response
+## <a name="example"></a>Example Content Response
 ```json
 {
 	"data": {
