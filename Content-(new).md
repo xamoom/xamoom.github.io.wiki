@@ -16,14 +16,14 @@ Contentblocks are devlivered in **included** with the same ids as in **relations
 * **social-sharing-url** - (String, optional) A url that should be shared (for example via Social Media) instead of this one.
 * **created-at** - (String, iso8601) ISO8601 formated date at which this content was created
 * **updated-at** - (String, iso8601) ISO8601 formated date at which this content was updated
-* **meta-datetime-from** - (String, iso8601, optional) ISO8601 formated date which indicates when this content is relevant. This is mostly used for events.
-* **meta-datetime-to** - (String, iso8601, optional) ISO8601 formated date which indicates when this content is relevant. This is mostly used for events.
+* **meta-datetime-from** - (String, iso8601, optional) ISO8601 formated date which indicates when this content is relevant. Only available if event package is activated.
+* **meta-datetime-to** - (String, iso8601, optional) ISO8601 formated date which indicates when this content is relevant. Only available if event package is activated.
 
 ## Relationships
 * **system** - (System) The realtionship to the system this content belongs to. (see -> [System](#system)) TODO
 * **blocks** - (Array<ContentBlock>) Sorted List of ContentBlock relationships of this content. The content block entities are delivered in **included** (see -> [ContentBlock](#contentblock)) TODO
 * **spot** - (Spot, optional) The spot that was used to access this content. Only given if this content was found via geofencing. (see -> [Spot](#spot)) TODO
-* **related-spot** - (Spot, optional) A spot that is somehow related to this content. Only given if the user has activated that feature and also uses it on this content item. (see -> [Spot](#spot)) TODO
+* **related-spot** - (Spot, optional) A spot that is somehow related to this content. Only given if the user has activated the event package feature and also uses it on this content item. (see -> [Spot](#spot)) TODO
 
 ## Query Filters
 * **location-identifier** - Query for a content that is currently assigned to a spot via a marker's location-identifier. `../contents?filter[location-identifier]=asd345`
