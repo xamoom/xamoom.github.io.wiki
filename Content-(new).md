@@ -7,7 +7,7 @@ Contentblocks are devlivered in **included** with the same ids as in **relations
 * [Attributes](#attributes)
 * [Relationships](#relationships)
 * [Query Filters](#query_filters)
-   *[Allowed Sort Expressions](#sort)
+    * [Allowed Sort Expressions](#sort)
 * [Example Content Response](#example)
 
 ## <a name="attributes"></a>Attributes
