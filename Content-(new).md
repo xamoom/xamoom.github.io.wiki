@@ -16,8 +16,8 @@ Contentblocks are devlivered in **included** with the same ids as in **relations
 * **social-sharing-url** - (String, optional) A url that should be shared (for example via Social Media) instead of this one.
 * **created-at** - (String, iso8601) ISO8601 formated date at which this content was created
 * **updated-at** - (String, iso8601) ISO8601 formated date at which this content was updated
-* **meta-datetime-from** - (String, iso8601) ISO8601 formated date which indicates when this content is relevant. This is mostly used for events.
-* **meta-datetime-to** - (String, iso8601) ISO8601 formated date which indicates when this content is relevant. This is mostly used for events.
+* **meta-datetime-from** - (String, iso8601, optional) ISO8601 formated date which indicates when this content is relevant. This is mostly used for events.
+* **meta-datetime-to** - (String, iso8601, optional) ISO8601 formated date which indicates when this content is relevant. This is mostly used for events.
 
 ## Relationships
 * **system** - (System) The system this spot belongs to. (see -> [System](#system)) TODO
