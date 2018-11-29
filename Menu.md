@@ -11,7 +11,7 @@ Menu entities contain relationships to all menu items. These are all [Content](h
 * **nearby-index** - (Int, optional) The position in the menu on which your frontend should show a menu item to get the user to a page that shows what is close to him. Use a [Spot](https://github.com/xamoom/xamoom.github.io/wiki/Spot) query with the user's location and a radius, sorted by distance, to get the content items attached to them. 
 
 ## <a name="relationships"></a>Relationships
-* **items** - ([Content](https://github.com/xamoom/xamoom.github.io/wiki/Content)) Sorted menu items - content items. A shortened version of these content items, with only the data needed for a menu, can also be found in the included part of this response object.
+* **items** - (Array<[Content](https://github.com/xamoom/xamoom.github.io/wiki/Content)>) Sorted menu items - content items. A shortened version of these content items, with only the data needed for a menu, can also be found in the included part of this response object.
 
 ## <a name="example"></a>Example Menu Response
 ```json
