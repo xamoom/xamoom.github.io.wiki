@@ -1,5 +1,5 @@
-* Type: styles
-* Path: /styles
+* Type: settings
+* Path: /settings
 
 Settings entities contain all settings for this system. You can only get the Settings of the System of the API key you are using. You can not query for Settings, just get yours by id. The id of your Settings can be found in the relationships of your System (see SYSTEM TODO). Do never hardcode this id, always get the system using your API key and get all ids you need from there.
 
