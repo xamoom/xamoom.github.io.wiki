@@ -7,7 +7,6 @@ If you do not know what xamoom is take a look at our [website](https://xamoom.co
 Before starting to develop your own solution based on xamoom, you should ensure that you meet all the prerequisites and take a look at xamoom's core concepts.
 
 * [Core Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Core-Concepts)
-* [Overall API Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Overall-API-concepts)
 
 ## Developing mobile Apps
 If you are developing Apps for Android or iOS, we highly recommend that you use our mobile SDKs. There is seriously no good reason to implement your own communication layer with our API on your own. Just choose your platform below and start building.
@@ -18,4 +17,6 @@ If you are developing Apps for Android or iOS, we highly recommend that you use 
 ## Developing other solutions
 The xamoom API can be used for a lot of things, like building a plugin for your CMS to integrate content managed in the xamoom CMS, or even building skills for Amazon Alexa, because most of the time you need a CMS, right?
 For these cases we offer direct access to our REST API. Below you can find all topics related to developing solutions using the API directly and without an SDK. Please do also note that you should read the [Overall API Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Overall-API-concepts) and [Core Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Core-Concepts) first and also inform yourself about Ephemeral ID TODO and Content Resons TODO, implementing both of these mechanisms is required for every solution to be accepted by our API.
+
+* [Overall API Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Overall-API-concepts)
 
