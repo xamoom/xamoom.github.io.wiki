@@ -7,6 +7,8 @@ Spot entities contain all information of a spot in xamoom. They either identify 
 * [Relationships](#relationships)
 * [Query Filters](#query_filters)
     * [Allowed Sort Expressions](#sort)
+* [Markers](#markers)
+    * [Attributes](#marker_attributes)
 * [Example Content Response](#example)
 
 ## <a name="attributes"></a>Attributes
