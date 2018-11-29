@@ -32,7 +32,7 @@ Contentblocks are devlivered in **included** with the same ids as in **relations
 * **related-spot** - ([Spot](https://github.com/xamoom/xamoom.github.io/wiki/Spot), optional) A spot that is somehow related to this content. Only given if the user has activated the event package feature and also uses it on this content item.
 
 ## <a name="query_filters"></a>Query Filters
-* **location-identifier** - Query for a content that is currently assigned to a spot via a marker's location-identifier. `../contents?filter[location-identifier]=asd345`
+* **location-identifier** - Query for a content that is currently assigned to a spot via a marker's location-identifier. You should always include all ContentConditions (TODO) parameters in queries for Content by Location Identifier Example: `../contents?filter[location-identifier]=asd345`
 * **lat** - Latitude of center point for geofence search. Example: `../contents?filter[lat]=46.14`
 * **lon** - Longitude of center point for geofence search. Example: `../contents?filter[lon]=14.112`
 * **radius** - Radius in meters for geofence search. Only works if lat and lon are also set. Example: `../contents?filter[radius]=500`
