@@ -22,6 +22,13 @@ All API calls require a valid API key bound to an active system. The API key has
 ## Example (cUrl)
 `curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://xamoom-217413.appspot.com/consumer/contents?id=A-VALID-CONTENT-ID&lang=de"`
 
+# eder
+No matter what you are building there are two mechanisms that **YOU HAVE TO** implement in order to use our API.
+Please read these two pages very carefully and implement these things in your solution. Otherwise **you will be blocked** from using the API.
+
+* [Counting monthly active users and enhancing the user experience](https://github.com/xamoom/xamoom.github.io/wiki/Counting-monthly-active-users-and-enhancing-the-user-experience)
+* [Setting Content Request Reasons](https://github.com/xamoom/xamoom.github.io/wiki/Content-Request-Reasons)
+
 # <a name="languages"></a>Selecting a language
 There is a special url query parameter to select a langauge. Please always include this "lang" parameter in all your calls. This tells the backend in which language you would like to recieve the data. If the item is available in the desired language it will be served to you in this language, otherwise you'll get the item in the system default language. This language value should be taken from the user's device language settings.
 
