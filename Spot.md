@@ -15,7 +15,7 @@ Spot entities contain all information of a spot in xamoom. They either identify 
 * **name** - (String) Localized name of this spot
 * **description** - (String) Localized description of this spot
 * **image** - (String, optional) Image url of this spot
-* **category** - (Int, optional) category of this spot. (see -> [supported categories] TODO)
+* **category** - (Int, optional) category of this spot. (see -> [Supported Categories](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Categories))
 * **location** - (Dict) Dictionary containing "lat" and "lon".
 * **tags** - (Array<String>, optional) List of this spot's tags
 * **custom-meta** - (Array<KeyValuePair>, optional) A language-independent list of Key-Value-Pairs with customer specific information about this object.
@@ -23,9 +23,9 @@ Spot entities contain all information of a spot in xamoom. They either identify 
 * **updated-at** - (String, iso8601) ISO8601 formated date at which this content was updated
 
 ## <a name="relationships"></a>Relationships
-* **system** - (System) The realtionship to the system this spot belongs to. (see -> [System](#system)) TODO
-* **content** - (Content) The realtionship to the content attached to this spot. Only available if you query for spots using the query parameter `include_content=true` (see -> [Content](#content)) TODO
-* **markers** - (Marker) A list of all markers attached to this spot. Only available if you query for spots using the query parameter `include_markers=true` (see -> [MArker](#marker)) TODO
+* **system** - ([System](https://github.com/xamoom/xamoom.github.io/wiki/System)) The realtionship to the system this spot belongs to.
+* **content** - ([Content](https://github.com/xamoom/xamoom.github.io/wiki/Content)) The realtionship to the content attached to this spot. Only available if you query for spots using the query parameter `include_content=true`
+* **markers** - ([Marker](#marker)) A list of all markers attached to this spot. Only available if you query for spots using the query parameter `include_markers=true`
 
 ## <a name="query_filters"></a>Query Filters
 * **lat** - Latitude of center point for geofence search. Only works if radius and lon are also set. Example: `../spots?filter[lat]=46.14`
@@ -45,7 +45,7 @@ Spot entities contain all information of a spot in xamoom. They either identify 
 * **created-at** - Creation date. Example: `../spots?sort=created-at`
 * **updated-at** - Last update date. Example: `../spots?sort=updated-at`
 
-## <a name="markers"></a>Markers
+## <a name="marker"></a>Markers
 A spot can have a list of markers attached to it. If you query for markers using the query parameter `include_markers=true`, you will get these as relationship and also the whole entities as part of the **included** objects of the response. There is no other way for you to get these. This can be used to save stuff offline to a device and still react to location identifiers of the markers.
 
 ### <a name="marker_attributes"></a>Attributes
