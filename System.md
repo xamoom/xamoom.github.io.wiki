@@ -12,14 +12,14 @@ System entities contain all information of the customer's system of the used API
 ## <a name="attributes"></a>Attributes
 * **display-name** - (String) Localized name of this System
 * **url** - (String) Url of the website of this System
-* **language** - (String) the default language of this System (see -> [Available language](#avasilable languages)) TODO
+* **language** - (String) the default language of this System (see -> [Supported Languages](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Languages))
 * **web-client-url** - (String, optional) The url of the mobile xamoom web client. Only available if it exists.
 * **is-demo** - (Bool, optionalwww.mywebsite.com) Indicates if this is a demo system or not.
 
 ## <a name="relationships"></a>Relationships
-* **style** - (System) The realtionship to the styling information of this system. (see -> [SystemStyle](#SystemStyle)) TODO
-* **setting** - (System) The realtionship to the settings information of this system. (see -> [Systemsetting](#Systemsetting)) TODO
-* **menu** - (System) The realtionship to the menu configuration of this system. (see -> [Systemmenu](#Systemmenu)) TODO
+* **style** - ([Style](https://github.com/xamoom/xamoom.github.io/wiki/Style)) The realtionship to the styling information of this system.
+* **setting** - ([Settings](https://github.com/xamoom/xamoom.github.io/wiki/Settings)) The realtionship to the settings information of this system.
+* **menu** - ([Menu](https://github.com/xamoom/xamoom.github.io/wiki/Menu)) The realtionship to the menu configuration of this system.
 
 ## <a name="query_filters"></a>Queries
 As mentioned you can not query for systems, but you use the query mechanism to get the system of your API key.
