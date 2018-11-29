@@ -14,3 +14,8 @@ If you are developing Apps for Android or iOS, we highly recommend that you use 
 
 * [iOS SDK](https://github.com/xamoom/xamoom-ios-sdk)
 * [Android SDK](https://github.com/xamoom/xamoom-android-sdk)
+
+## Developing other solutions
+The xamoom API can be used for a lot of things, like building a plugin for your CMS to integrate content managed in the xamoom CMS, or even building skills for Amazon Alexa, because most of the time you need a CMS, right?
+For these cases we offer direct access to our REST API. Below you can find all topics related to developing solutions using the API directly and without an SDK. Please do also note that you should read the [Overall API Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Overall-API-concepts) and [Core Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Core-Concepts) first and also inform yourself about Ephemeral ID TODO and Content Resons TODO, implementing both of these mechanisms is required for every solution to be accepted by our API.
+
