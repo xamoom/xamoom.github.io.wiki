@@ -26,10 +26,10 @@ Contentblocks are devlivered in **included** with the same ids as in **relations
 * **meta-datetime-to** - (String, iso8601, optional) ISO8601 formated date which indicates when this content is relevant. Only available if event package is activated.
 
 ## <a name="relationships"></a>Relationships
-* **system** - (System) The realtionship to the system this content belongs to. (see -> [System](https://github.com/xamoom/xamoom.github.io/wiki/System))
-* **blocks** - (Array<ContentBlock>) Sorted List of ContentBlock relationships of this content. The content block entities are delivered in **included** (see -> [ContentBlock](https://github.com/xamoom/xamoom.github.io/wiki/ContentBlock))
-* **spot** - (Spot, optional) The spot that was used to access this content. Only given if this content was found via geofencing. (see -> [Spot](https://github.com/xamoom/xamoom.github.io/wiki/Spot))
-* **related-spot** - (Spot, optional) A spot that is somehow related to this content. Only given if the user has activated the event package feature and also uses it on this content item. (see -> [Spot](https://github.com/xamoom/xamoom.github.io/wiki/Spot))
+* **system** - ([System](https://github.com/xamoom/xamoom.github.io/wiki/System)) The realtionship to the system this content belongs to.
+* **blocks** - (Array<[ContentBlock](https://github.com/xamoom/xamoom.github.io/wiki/ContentBlock)>) Sorted List of ContentBlock relationships of this content. The content block entities are delivered in **included**.
+* **spot** - ([Spot](https://github.com/xamoom/xamoom.github.io/wiki/Spot), optional) The spot that was used to access this content. Only given if this content was found via geofencing.
+* **related-spot** - ([Spot](https://github.com/xamoom/xamoom.github.io/wiki/Spot), optional) A spot that is somehow related to this content. Only given if the user has activated the event package feature and also uses it on this content item.
 
 ## <a name="query_filters"></a>Query Filters
 * **location-identifier** - Query for a content that is currently assigned to a spot via a marker's location-identifier. `../contents?filter[location-identifier]=asd345`
