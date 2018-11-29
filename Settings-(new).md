@@ -10,9 +10,9 @@ Settings entities contain all settings for this system. You can only get the Set
 * **app-id-google-play** - (String, optional) The id of an App in Google Play Store associated with this System. Use this to show a link to the App.
 * **app-id-itunes** - (String, optional) The id of an App in App Store associated with this System. Use this to show a link to the App.
 * **google-tagmanager-id** - (String, optional) The Google Tag Manager id of associated with this System. Use this to integrate GTM in your frontend.
-* **is-social-sharing-active** - (Bool) Indicates if the Social Sharing feature is activated. If this is set to true, show a button to share this content via Social Networks and do not forget to check if this contet has a **social-sharing-url** specified, because if this is the case you have to share this url instead of the one of this content.
-**is-cookie-warning-enabled** - (Bool) If this is set to true, show a valid cookie warning banner.
-**is-recommendations-active** - (Bool) Indicates if the Recommendations feature is activated. If this is true, query for recommendations (See Content TODO) and show them here.
+* **is-social-sharing-active** - (Bool) Indicates if the Social Sharing feature is activated. If this is set to true, show a button to share this content via Social Networks and do not forget to check if this contet has a * * **social-sharing-url** specified, because if this is the case you have to share this url instead of the one of this content.
+* **is-cookie-warning-enabled** - (Bool) If this is set to true, show a valid cookie warning banner.
+* **is-recommendations-active** - (Bool) Indicates if the Recommendations feature is activated. If this is true, query for recommendations (See Content TODO) and show them here.
 
 ## <a name="example"></a>Example Settings Response
 ```json
