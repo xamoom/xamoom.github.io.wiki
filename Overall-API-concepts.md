@@ -22,7 +22,7 @@ All API calls require a valid API key bound to an active system. The API key has
 ## Example (cUrl)
 `curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://xamoom-217413.appspot.com/consumer/contents?id=A-VALID-CONTENT-ID&lang=de"`
 
-# eder
+# <a name="mandatory"></a>Mandatory API mechanisms
 No matter what you are building there are two mechanisms that **YOU HAVE TO** implement in order to use our API.
 Please read these two pages very carefully and implement these things in your solution. Otherwise **you will be blocked** from using the API.
 
