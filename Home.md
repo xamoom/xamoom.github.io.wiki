@@ -8,6 +8,13 @@ Before starting to develop your own solution based on xamoom, you should ensure 
 
 * [Core Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Core-Concepts)
 
+## <a name="mandatory"></a>Mandatory API mechanisms
+No matter what you are building there are two mechanisms that **YOU HAVE TO** implement in order to use our API.
+Please read these two pages very carefully and implement these things in your solution. Otherwise **you will be blocked** from using the API.
+
+* [Counting monthly active users and enhancing the user experience](https://github.com/xamoom/xamoom.github.io/wiki/Counting-monthly-active-users-and-enhancing-the-user-experience)
+* [Setting Content Request Reasons](https://github.com/xamoom/xamoom.github.io/wiki/Content-Request-Reasons)
+
 ## Developing mobile Apps
 If you are developing Apps for Android or iOS, we highly recommend that you use our mobile SDKs. There is seriously no good reason to implement your own communication layer with our API on your own. Just choose your platform below and start building.
 
