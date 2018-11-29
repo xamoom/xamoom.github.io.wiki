@@ -2,3 +2,12 @@ The xamoom CMS allow the user to add more than just the default [Content](https:
 
 # Server-Side Conditions
 These conditions are resolved by the backend, so you as a frontend developer do not have to send any client-side information to server to make them work. The only thing that you have to, and you have to do that anyway, is to tka care of the [Ephemeral Id](https://github.com/xamoom/xamoom.github.io/wiki/Counting-monthly-active-users-and-enhancing-the-user-experience) in your requests to the backend.
+
+**Server-Side Conditions are:**
+* visits today
+* visits this week
+* visits this month 
+* visits all time
+* visits last three days 
+* visits last seven days 
+* visits last thirty days 
