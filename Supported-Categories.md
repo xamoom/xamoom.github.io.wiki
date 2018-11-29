@@ -1,4 +1,4 @@
-The following categories are supported by xamoom. Categories can be used to either show icons on spots or content entities or change their map pons for example. All APIs use these identifiers.
+The following categories are supported by xamoom. Categories can be used to either show icons on spots or content entities or change their map pins for example. All APIs use these identifiers.
 
  * **0** = ambulance
  * **1** = harbour
