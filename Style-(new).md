@@ -4,7 +4,7 @@
 Style entities contain all style settings for this system. You can only get the Style of the System of the API key you are using. You can not query for styles, just get yours by id. The id of your style can be found in the relationships of your System (see SYSTEM TODO). Do never hardcode this id, always get the system using your API key and get all ids you need from there.
 
 * [Attributes](#attributes)
-* [Example Content Response](#example)
+* [Example Style Response](#example)
 
 ## <a name="attributes"></a>Attributes
 * **foreground-color** - (String) HEX encoded foreground color to use in your frontend.
