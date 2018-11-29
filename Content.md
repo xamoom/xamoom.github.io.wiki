@@ -16,7 +16,7 @@ Contentblocks are devlivered in **included** with the same ids as in **relations
 * **display-name** - (String) Localized title of this content
 * **description** - (String) Localized description (excerpt) of this content
 * **cover-image-url** - (String, optional) Url of the content's cover image
-* **category** - (Int, optional) category of this content. (see -> [supported categories] TODO)
+* **category** - (Int, optional) category of this content. (see -> [Supported Categories](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Categories))
 * **tags** - (Array<String>, optional) List of this content's tags
 * **custom-meta** - (Array<KeyValuePair>, optional) A language-independent list of Key-Value-Pairs with customer specific information about this object.
 * **social-sharing-url** - (String, optional) A url that should be shared (for example via Social Media) instead of this one.
@@ -26,10 +26,10 @@ Contentblocks are devlivered in **included** with the same ids as in **relations
 * **meta-datetime-to** - (String, iso8601, optional) ISO8601 formated date which indicates when this content is relevant. Only available if event package is activated.
 
 ## <a name="relationships"></a>Relationships
-* **system** - (System) The realtionship to the system this content belongs to. (see -> [System](#system)) TODO
-* **blocks** - (Array<ContentBlock>) Sorted List of ContentBlock relationships of this content. The content block entities are delivered in **included** (see -> [ContentBlock](#contentblock)) TODO
-* **spot** - (Spot, optional) The spot that was used to access this content. Only given if this content was found via geofencing. (see -> [Spot](#spot)) TODO
-* **related-spot** - (Spot, optional) A spot that is somehow related to this content. Only given if the user has activated the event package feature and also uses it on this content item. (see -> [Spot](#spot)) TODO
+* **system** - (System) The realtionship to the system this content belongs to. (see -> [System](https://github.com/xamoom/xamoom.github.io/wiki/System))
+* **blocks** - (Array<ContentBlock>) Sorted List of ContentBlock relationships of this content. The content block entities are delivered in **included** (see -> [ContentBlock](https://github.com/xamoom/xamoom.github.io/wiki/ContentBlock))
+* **spot** - (Spot, optional) The spot that was used to access this content. Only given if this content was found via geofencing. (see -> [Spot](https://github.com/xamoom/xamoom.github.io/wiki/Spot))
+* **related-spot** - (Spot, optional) A spot that is somehow related to this content. Only given if the user has activated the event package feature and also uses it on this content item. (see -> [Spot](https://github.com/xamoom/xamoom.github.io/wiki/Spot))
 
 ## <a name="query_filters"></a>Query Filters
 * **location-identifier** - Query for a content that is currently assigned to a spot via a marker's location-identifier. `../contents?filter[location-identifier]=asd345`
