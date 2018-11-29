@@ -2,3 +2,9 @@ All models of the xamoom API are served as [json:api objects](https://jsonapi.or
 
 Available Objects:
 * [Content (a.k.a. Pages)](https://github.com/xamoom/xamoom.github.io/wiki/Content)
+* [ContentBlock](https://github.com/xamoom/xamoom.github.io/wiki/ContentBlock)
+* [Spot](https://github.com/xamoom/xamoom.github.io/wiki/Spot)
+* [System](https://github.com/xamoom/xamoom.github.io/wiki/System)
+* [Style](https://github.com/xamoom/xamoom.github.io/wiki/Style)
+* [Settings](https://github.com/xamoom/xamoom.github.io/wiki/Settings)
+* [Menu](https://github.com/xamoom/xamoom.github.io/wiki/Menu)
