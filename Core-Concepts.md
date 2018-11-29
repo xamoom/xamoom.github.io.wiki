@@ -6,6 +6,7 @@ xamoom connects physical places and real life objects with content items. This m
     * [Content Ids](#content_ids)
     * [Content Blocks](#content_blocks)
 * [API Keys](#api_keys)
+* [Never hardcode ids!](#ids)
 
 # <a name="connecting_things_and_places"></a>Connecting things and places
 xamoom uses so called markers to connect a physical place or object with its digital representation - the spot - which is connected to a page. In the API, pages are called content. The reason for this is that although content items look like pages on the web, this is only the way it is shown to the user. Technically, they are containers for so called content blocks, which contain various types of data.
