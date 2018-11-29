@@ -7,6 +7,7 @@ xamoom connects physical places and real life objects with content items. This m
     * [Content Blocks](#content_blocks)
 * [API Keys](#api_keys)
 * [Never hardcode ids!](#ids)
+* [Date and time values](#utc)
 
 # <a name="connecting_things_and_places"></a>Connecting things and places
 xamoom uses so called markers to connect a physical place or object with its digital representation - the spot - which is connected to a page. In the API, pages are called content. The reason for this is that although content items look like pages on the web, this is only the way it is shown to the user. Technically, they are containers for so called content blocks, which contain various types of data.
@@ -43,7 +44,7 @@ You can find your API key by logging into you xamoom system on [xamoom.net](http
 # <a name="ids"></a>Never hardcode ids!
 **This is very important!** Never ever hardcode any Id in your application. Not even the one of your system. Always use your API key to get your system, without id and from there on use the relationships to get objects like Style or Settings. Also never hardcode Content Ids, always query for them by tags or use location identifiers to get content that is connected to a place or object. This will make your life a lot easier and makes your solution a lot more flexible.
 
-# <a name="ids"></a>All dates are ISO 8601 UTC!
+# <a name="utc"></a>Date and time values
 **This is very important!** All dates that you will reveive from the API are in UTC. So you have to convert them to the user's local time. Also if you use timestamps to query for something you have to use ISO8601 format and convert the local time to UTC, before sendig it to the backend.
 
 * Example in correct format: **2007-12-24T18:21Z**
