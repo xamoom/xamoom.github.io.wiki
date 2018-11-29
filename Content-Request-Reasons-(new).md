@@ -10,79 +10,10 @@ Every time you get a content by id - *THIS DOES NOT APPLY TO QUERIES* - you have
 * **0** - Use this if you query for a content by id to show it in full in an app or mobile web client.
 * **1** - Use this if you query for a content by by location identifier (like a QR id) to show it in full in an app or mobile web client.
 * **2** - Use this if you query for a content by id to show it in full in another website. The Wordpress plugin, which is used to integrate content from the xamoom CMS into other websites uses this one on every request, for example.
-
-""" DatapointTypeLinkedContentRequest indicates that this datapoint
-was created by an enduser showing information about a content to link to it. """
-DatapointTypeLinkedContentRequest = 3
-
-""" DatapointTypeNotificationContentRequest indicates that this datapoint
-was created by an enduser showing information about a content to show a notification. """
-DatapointTypeNotificationContentRequest = 4
-
-""" DatapointTypeNotificationContentRequest indicates that this datapoint
-was created by an enduser showing information about a content opened via notification or from beacon list. """
-DatapointTypeNotificationOpenContentRequest = 5
-
-""" DatapointTypeBeaconShowContentRequest indicates that this datapoint
-was created by an enduser showing information about a content to show it in beacon list. """
-DatapointTypeBeaconShowContentRequest = 6
-
-""" DatapointTypeSaveOfflineContentRequest indicates that this datapoint
-was created by an enduser getting information about a content to store it offline. """
-DatapointTypeSaveOfflineContentRequest = 7
-
-""" DatapointTypeMenuContentRequest indicates that this datapoint
-was created by an enduser showing information about a content to show it in menu. """
-DatapointTypeMenuContentRequest = 8
-
-""" DatapointTypeSeenAtLocation indicates that this datapoint
-was created by an enduser that was seen at a location (not spot related - geo only). """
-DatapointTypeSeenAtLocation = 9
-
-""" DatapointTypeSeenAtSpot indicates that this datapoint
-was created by an enduser that was seen at a spot (spot related - not a content call). """
-DatapointTypeSeenAtSpot = 10
-
-""" DatapointTypeEddystoneNotification indicates that this datapoint
-was created by an enduser that received a notification, because of an eddystone. """
-DatapointTypeEddystoneNotification = 11
-
-""" DatapointTypeFacebookSharePreview indicates that this datapoint
-was created by  facebook bot that created a preview, because the url was shared. """
-DatapointTypeFacebookSharePreview = 12
-
-""" DatapointTypeSearchEngineCrawler indicates that this datapoint
-was created by a search engine crawler bot. """
-DatapointTypeSearchEngineCrawler = 13
-
-""" DatapointTypeUnknowRobotUserAgent indicates that this datapoint
-was created by accessing /robot from an unexpected source. """
-DatapointTypeUnknowRobotUserAgent = 14
-
-""" DatapointTypeWhatsappSharePreview indicates that this datapoint
-was created by  WhatsApp bot that created a preview, because the url was shared. """
-DatapointTypeWhatsappSharePreview = 15
-
-""" DatapointTypeSkypeSharePreview indicates that this datapoint
-was created by  Skype bot that created a preview, because the url was shared. """
-DatapointTypeSkypeSharePreview = 16
-
-""" DatapointTypeSlackSharePreview indicates that this datapoint
-was created by  Slack bot that created a preview, because the url was shared. """
-DatapointTypeSlackSharePreview = 17
-
-""" DatapointTypeLinkedInSharePreview indicates that this datapoint
-was created by  LinkedIn bot that created a preview, because the url was shared. """
-DatapointTypeLinkedInSharePreview = 18
-
-""" DatapointTypeTelegramSharePreview indicates that this datapoint
-was created by  Telegram bot that created a preview, because the url was shared. """
-DatapointTypeTelegramSharePreview = 19
-
-""" DatapointTypeTwitterSharePreview indicates that this datapoint
-was created by  Twitter bot that created a preview, because the url was shared. """
-DatapointTypeTwitterSharePreview = 20
-
-""" DatapointTypeAmazonAlexaContentRequest indicates that this datapoint
-was created by an Amazon Alexa Skill that requested a Content """
-DatapointTypeAmazonAlexaContentRequest = 21
+* **3** - Use this if you query for a content to show just parts of it, like the title and maybe the excerpt, because you are showing a link to this content. Getting a content item for ContentBlock (see ContentBlocks TODO) type 6, for example, requires you to set this reason.
+* **4** - Use this if you query for a content to show a notification in an app or so. So, for example, if your app discovers an iBeacon and you need the content title in the notification, you have to query for this content using this reason.
+* **5** - If a user opens a content item in your app, by opening an iBeacon notification and you have to load the content to show it in full, you have to use this reason.
+* **6** - If your app has a list showing content items arroiund the user based on iBeacons in reach, you have to use this reason to query for the content items to show in this list.
+* **7** - If you are saving a content item to an offline storage, you have to use this reason when retrieving the content.
+* **8** - If you need to load a content item to show a menu that needs more than the information included in the menu response, you have to use this reason when retrieving the content.
+* **21** - If you are implementing a voice assistant application (Alexa Skill, Google Assistant Action, and so on..), all of your content request have to use this reason.
