@@ -15,7 +15,7 @@ Getting a content entity by id
  * and a valid content id as Paramter.
 
 # <a name="authentication"></a>Authentication
-All API calls require a valid API key bound to an active system. The API key has to be sent in ** Apikey ** HTTP Header of each and every request.
+All API calls require a valid API key bound to an active system. The API key has to be sent in **Apikey** HTTP Header of each and every request.
 
 ## Example (cUrl)
 `curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://xamoom-217413.appspot.com/consumer/contents?id=A-VALID-CONTENT-ID&lang=de"`
