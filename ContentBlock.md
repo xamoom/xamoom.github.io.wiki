@@ -44,18 +44,18 @@ This block contains a url in the "link-url" field, which is the target of this l
 ### 5 - Ebook
 This block contains the url of a PDF, Ebup or Mobi file in the "file-id" field. This file should be downloaded to the user's device, if he interacts with the content block.  It also contains a "title" and "text", which are used to describe this ebook.
 ### 6 - Content
-This block contains the id of a referenced content (page) in the field "content-id". This block is used to navigate from one content item to another. To show informations like the title or the cover image of the referenced content in this content block, you need to retrieve this content item by id. Please always use the right x-reason header (see -> [reasons] TODO) when getting a content for reasons like this.
+This block contains the id of a referenced content (page) in the field "content-id". This block is used to navigate from one content item to another. To show informations like the title or the cover image of the referenced content in this content block, you need to retrieve this content item by id. Please always use the right x-reason header (see -> [Setting Content Request Reasons](https://github.com/xamoom/xamoom.github.io/wiki/Content-Request-Reasons)) when getting a content for reasons like this.
 ### 7 - Soundcloud
 This block contains the url of the soundcloud page that should be used to show a soundcloud player here.  It also contains a "title", which is used to describe this soundcloud track.
 ### 8 - Download
 This block contains the url of a vCard or iCal file in the "file-id" field. This file should be downloaded to the user's device, if he interacts with the content block.  It also contains a "title" and "text", which are used to describe this download as well as a "download-type" (see -> [Download Types](#download_types)), which is used to show the user what kind of file this is.
 ### 9 - Spotmap
-This block is used to show the user a map of spots. It is totally up to you, which kind of map you use to do so. The block contains a field "spot-map-tags", which contains the tags you need to query for spots (see -> [spots] TODO). The result of this query are the spots, which you should display on this map. Keep in mind that the result of this query can have several pages, which means you have to keep loading spots until you got all of them.
+This block is used to show the user a map of spots. It is totally up to you, which kind of map you use to do so. The block contains a field "spot-map-tags", which contains the tags you need to query for spots (see -> [Spot](https://github.com/xamoom/xamoom.github.io/wiki/Spot)). The result of this query are the spots, which you should display on this map. Keep in mind that the result of this query can have several pages, which means you have to keep loading spots until you got all of them.
 This content block also contains a title, which is used to describe this map, and the "should-show-content-on-spotmap" flag, which if true, indicates, that you should also display information about and maybe a way to get to the content that is attached to each spot on the map.
 ### 10 - Include
 You will never receive this kind of content block via this API. Instead you will any other content blocks of a referenced content item at this position. So just ignore it, you will simply get content blocks here like they were a part of this page.
 ### 11 - Content List
-This block is used to show a list of references to other content items. It works similar to the Spot Map block. It contains tags in the "content-list-tags" field, which you need to query for content (see -> [content] TODO) and show them as a list at this position. It also contains a field "content-list-page-size", which defines the page size for your query and a flag "content-list-sort-asc", which indicates if it should be sorted ASC or DESC. This also means that you should let the user manually load the next page, using something like a "load more" button until the query has returned all results.
+This block is used to show a list of references to other content items. It works similar to the Spot Map block. It contains tags in the "content-list-tags" field, which you need to query for content (see -> [Content](https://github.com/xamoom/xamoom.github.io/wiki/Content)) and show them as a list at this position. It also contains a field "content-list-page-size", which defines the page size for your query and a flag "content-list-sort-asc", which indicates if it should be sorted ASC or DESC. This also means that you should let the user manually load the next page, using something like a "load more" button until the query has returned all results.
 
 ## <a name="link_types"></a>Link Types
 ### 0 - Facebook
@@ -106,4 +106,4 @@ Indicates that this file is an iCal file. Style it accordingly.
 Indicates that this file is a GPX file. Style it accordingly.
 
 ## <a name="example"></a> Example ContentBlock Response
-(see -> [content] TODO)
+(see -> [Content](https://github.com/xamoom/xamoom.github.io/wiki/Content))
