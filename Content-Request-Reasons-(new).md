@@ -1,4 +1,5 @@
 **This is very important!** Please always use the right content reason on every request, in which you are retrieving a Contet item (see content TODO). If we detect solutions that do not do this, we will **deactivate** them, because this would pollute the Analytics data of this customer and that is a bad thing.
+This also applies to the mobile SDKs. Some reasons are set by the SDK automatically, but some you have to set on your own. So keep that in mind, when implementing your application.
 
 ## How it works
 Every time you get a content by id - *THIS DOES NOT APPLY TO QUERIES* - you have to specify why you are doing this. In other words, the backend needs to know what you are going to do with this content. The good news is, that this is very easy to do. You just have to set the correct value of the ´X-Reason´ header on the request.
