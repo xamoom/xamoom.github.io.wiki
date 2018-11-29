@@ -20,7 +20,7 @@ For these cases we offer direct access to our REST API. Below you can find all t
 
 * [Overall API Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Overall-API-concepts)
 
-## <a name="mandatory"></a>Mandatory API mechanisms
+### <a name="mandatory"></a>Mandatory API mechanisms
 No matter what you are building there are two mechanisms that **YOU HAVE TO** implement in order to use our API.
 Please read these two pages very carefully and implement these things in your solution. Otherwise **you will be blocked** from using the API.
 
