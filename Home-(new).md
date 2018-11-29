@@ -10,7 +10,7 @@ Before starting to develop your own solution based on xamoom, you should ensure 
 * [Overall API Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Overall-API-concepts)
 
 ## Developing mobile Apps
-If you are developing Apps for Android or iOS, we highly recommend that you use our mobile SDKs. There is seriously no good reason to implemnt your own communication layer with our API on your own. Just choose your platform below and start building.
+If you are developing Apps for Android or iOS, we highly recommend that you use our mobile SDKs. There is seriously no good reason to implement your own communication layer with our API on your own. Just choose your platform below and start building.
 
 * [iOS SDK](https://github.com/xamoom/xamoom-ios-sdk)
 * [Android SDK](https://github.com/xamoom/xamoom-android-sdk)
