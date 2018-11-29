@@ -38,3 +38,6 @@ As already mentioned a Content includes a list of ContentBlocks for each languag
 # <a name="api_keys"></a>API keys
 For each and every API call you need an API key. These keys are bound to a system, which means that you can only access data of your system with your key. If you try to access a Content item of a different system, the call will fail.
 You can find your API key by logging into you xamoom system on [xamoom.net](http://xamoom.net). There you go to the **Start** and on the right side panel you'll find your API key. If you can't find it there, please contact us.
+
+# <a name="ids"></a>Never hardcode ids!
+**This is very important!** Never ever hardcode any Id in your application. Not even the one of your system. Always use your API key to get your system, without id and from there on use the relationships to get objects like Style or Settings. Also never hardcode Content Ids, always query for them by tags or use location identifiers to get content that is connected to a place or object. This will make your life a lot easier and keeps your solution more flexible.
