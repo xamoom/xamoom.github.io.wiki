@@ -23,3 +23,5 @@ In addition you can specify any client side condition you need for your solution
 To go on with the age-example this could look something like this:
 `Example: GET .../contents?condition[age]=24&condition[x-datetime]=2018-11-29T13:37:23Z&filter[location-identifier]=123abc&lang=de`
 
+**The SDKs for Android and iOS offer parameters in the methods to get Content by location identifier, which makes this a lot easier for you and you do not have to take care of the raw query parameters yourself.**
+
