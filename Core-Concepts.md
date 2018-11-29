@@ -42,3 +42,8 @@ You can find your API key by logging into you xamoom system on [xamoom.net](http
 
 # <a name="ids"></a>Never hardcode ids!
 **This is very important!** Never ever hardcode any Id in your application. Not even the one of your system. Always use your API key to get your system, without id and from there on use the relationships to get objects like Style or Settings. Also never hardcode Content Ids, always query for them by tags or use location identifiers to get content that is connected to a place or object. This will make your life a lot easier and makes your solution a lot more flexible.
+
+# <a name="ids"></a>All dates are ISO 8601 UTC!
+**This is very important!** All dates that you will reveive from the API are in UTC. So you have to convert them to the user's local time. Also if you use timestamps to query for something you have to use ISO8601 format and convert the local time to UTC, before sendig it to the backend.
+
+* Example in correct format: **2007-12-24T18:21Z**
