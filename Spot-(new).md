@@ -43,6 +43,18 @@ Spot entities contain all information of a spot in xamoom. They either identify 
 * **created-at** - Creation date. Example: `../spots?sort=created-at`
 * **updated-at** - Last update date. Example: `../spots?sort=updated-at`
 
+## <a name="markers"></a>Markers
+A spot can have a list of markers attached to it. If you query for markers using the query parameter `include_markers=true`, you will get these as relationship and also the whole entities as part of the **included** objects of the response. There is no other way for you to get these. This can be used to save stuff offline to a device and still react to location identifiers of the markers.
+
+### <a name="marker_attributes"></a>Attributes
+* **qr** - (String) QR id of this marker.
+* **nfc** - (String) NFC id of this marker.
+* **ibeacon-region-uid** - (String) iBeacon Region UUID id of this marker.
+* **ibeacon-major** - (Int) iBeacon major of this marker.
+* **ibeacon-minor** - (Int) iBeacon minor of this marker.
+* **eddystone-url** - (String) Eddystone url of this marker.
+* **custom-marker-id** - (String, optional) Custom marker id of this marker.
+
 ## <a name="example"></a>Example Content Response
 ```json
 {
