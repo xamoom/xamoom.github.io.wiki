@@ -19,6 +19,7 @@ The xamoom API can be used for a lot of things, like building a plugin for your 
 For these cases we offer direct access to our REST API. Below you can find all topics related to developing solutions using the API directly and without an SDK. Please do also note that you should read the [Overall API Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Overall-API-concepts) and [Core Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Core-Concepts) first and also inform yourself about Ephemeral ID TODO and Content Resons TODO, implementing both of these mechanisms is required for every solution to be accepted by our API.
 
 * [Overall API Concepts](https://github.com/xamoom/xamoom.github.io/wiki/Overall-API-concepts)
+* [API Model Specifications](https://github.com/xamoom/xamoom.github.io/wiki/API-Model-Specifications)
 
 ### <a name="mandatory"></a>Mandatory API mechanisms
 No matter what you are building there are two mechanisms that **YOU HAVE TO** implement in order to use our API.
