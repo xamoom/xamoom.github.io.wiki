@@ -42,7 +42,9 @@ Contentblocks are devlivered in **included** with the same ids as in **relations
 * **created-to** - Search for content items that were created before given date (as ISO8601 date UTC). Example: `../contents?filter[created-to]=2017-05-25T17:26:01Z`
 * **meta-from-datetime** - Search for content items that have the meta timestamp from set to a date before given date (as ISO8601 date UTC). Example: `../contents?filter[meta-from-datetime]=2017-05-25T17:26:01Z`
 * **meta-to-datetime** - Search for content items that have the meta timestamp to set to a date after given date (as ISO8601 date UTC). Example: `../contents?filter[meta-to-datetime]=2017-05-25T17:26:01Z`
-* **related-spot** - Search for content items that have set their related spot to the given one. Example: `../contents?filter[related-spot]=123
+* **related-spot** - Search for content items that have set their related spot to the given one. Example: `../contents?filter[related-spot]=123`
+* **recommend** - This special query parameter, if set to true, will query for Content that is recommended for this user. It will at most return 10 items and paging as well as sorting is ignored, since it is sorted by how likly it is that this user is interessted in a certain item. This feature is one of the reasons, why you have to take care of the [Ephemeral Id](https://github.com/xamoom/xamoom.github.io/wiki/Counting-monthly-active-users-and-enhancing-the-user-experience) in your application.
+Example: `../contents?recommend=true`
 
 ### <a name="sort"></a>Allowed Sort Expressions
 * **name** - Internal name of content entity. Example: `../contents?sort=name`
