@@ -1,5 +1,6 @@
 All xamoom APIs follow the json:api convetions. These shared conventions, increase productivity, take advantage of generalized tooling. Before getting started with our APIs you should inform yourself about these conventions at the [jsonapi.org](http://jsonapi.org/).
-After you've done that keep on reading of how the xamoom APIs are structured and how we implemented these conventions for different use cases.
+After you've done that keep on reading of how the xamoom APIs are structured and how we implemented these conventions for different use cases. 
+As soon as you are familiar with everything on this page, you might want to check out all [API Model Specifications](https://github.com/xamoom/xamoom.github.io/wiki/API-Model-Specifications).
 
 # <a name="url_structure"></a>URL structure
 All xamoom API calls work the same way and also the urls to access entities are structured using the same logic.
