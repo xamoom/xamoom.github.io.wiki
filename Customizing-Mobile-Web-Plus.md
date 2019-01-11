@@ -101,8 +101,7 @@ To set the text (header included) you can use `button-text`.
 To set the icons you can use `button-icon`.
  
     .button-icon {
-        background-color: crimson; /* new background color of all content block icons   */
-        
+        background-color: crimson; /* new background color of all content block icons */
     }
 
 These selectors exists so you can quickly associate the app with your corporate identity.
