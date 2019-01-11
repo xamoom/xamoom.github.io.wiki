@@ -21,7 +21,11 @@ The advantage of this functionality is that the changes are applied platform-wid
 More information about system-wide styling can be found in our [Manual](https://my.xamoom.com/hilfe-lernen/handbuch/03-ein-kurzer-rundgang/).
 
 ## Where to put my CSS styles?
-The app we build for you is configured to check for a presence of additional file `custom.css` on the fly. All your custom rules should be written in this file so that they are picked by the app and interpreted by browser. 
+If your Mobile Web Plus app is hosted in the xamoom infrastructure, you will find a tab called web style in the CMS. This tab features a CSS editor, which allows you to easily customize your Mobile Web Plus app.
+
+If you decide to host yourself, the app we build for you is configured to check for a presence of an additional file called `custom.css` on the fly. 
+
+All your custom rules should be written in the web style editor or in this file, so that they are picked up by the app and interpreted by browser. 
 
 ## Placement of the custom.css
 The `custom.css` should be located in the `assets/` directory of the app. Let's assume your app is served from  `/public_html/` directory. The absolute path to the `custom.css` would be as follows: `/public_html/assets/custom.css`.
@@ -128,4 +132,3 @@ Regardless of the file type, E-book blocks can be targeted using the combination
 If you feel that it would be nicer to provide more granular structure in order to target further elements/sections of the page, feel free to contact us at [support [at] xamoom.com](mailto:support@xamoom.com). Our product undergoes modifications on a regular basis, hence we would like to kindly ask you for understanding if the documentation is out-of-date and letting us know about any inconsistencies you may find. Thank you a lot!
 
 Developed in Austria with <3
-
