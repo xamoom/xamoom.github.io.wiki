@@ -96,6 +96,19 @@ To set the text (header included) you can use `button-text`.
         font-size: 18px; /* text size */
     }
 
+If you only want to set the headers, you can use `h4.button-text`.
+ 
+    h4.button-text {
+        color: white; /* changes text color only for headers */
+    }
+
+If you only want to set the text, you can use `p.button-text`.
+ 
+    p.button-text {
+        color: black; /* changes text color only for headers */
+    }
+
+
 #### Icons
 
 To set the icons you can use `button-icon`.
