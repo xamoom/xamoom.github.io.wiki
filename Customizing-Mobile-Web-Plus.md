@@ -84,7 +84,7 @@ There are three CSS selectors which you can use to style every link-block, downl
 To set the background you can use `button-background`.
  
     .button-background {
-        background-color: limegreen; /* new background color of all content blocks */
+        background-color: limegreen !important; /* new background color of all content blocks */
     }
 
 #### Text
@@ -92,20 +92,20 @@ To set the background you can use `button-background`.
 To set the text (header included) you can use `button-text`.
  
     .button-text {
-        color: navy; /* text color  */
-        font-size: 18px; /* text size */
+        color: navy !important; /* text color  */
+        font-size: 18px !important; /* text size */
     }
 
 If you only want to set the headers, you can use `h4.button-text`.
  
     h4.button-text {
-        color: white; /* changes text color only for headers */
+        color: white !important; /* changes text color only for headers */
     }
 
 If you only want to set the text, you can use `p.button-text`.
  
     p.button-text {
-        color: black; /* changes text color only for headers */
+        color: black !important; /* changes text color only for headers */
     }
 
 
@@ -114,7 +114,7 @@ If you only want to set the text, you can use `p.button-text`.
 To set the icons you can use `button-icon`.
  
     .button-icon {
-        background-color: crimson; /* new background color of all content block icons */
+        background-color: crimson !important; /* new background color of all content block icons */
     }
 
 These selectors exists so you can quickly associate the app with your corporate identity.
