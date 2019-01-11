@@ -76,6 +76,37 @@ The header menu icon is a SVG image, thus CSS for SVG elements apply:
 
 ## Content-blocks
 
+### General Content-block styling
+
+There are three CSS selectors which you can use to style every link-block, download-block and the audio-player. These are very useful if you want to set a general style for your app.
+#### Background
+
+To set the background you can use `button-background`.
+ 
+    .button-background {
+        background-color: limegreen; /* new background color of all content blocks */
+    }
+
+#### Text
+
+To set the text (header included) you can use `button-text`.
+ 
+    .button-text {
+        color: navy; /* text color  */
+        font-size: 18px; /* text size */
+    }
+
+#### Icons
+
+To set the icons you can use `button-icon`.
+ 
+    .button-icon {
+        background-color: crimson; /* new background color of all content block icons   */
+        
+    }
+
+These selectors exists so you can quickly associate the app with your corporate identity.
+
 ### Audio player (audio block)
 A very common demand from our customers is adjusting background color of the audio player to fit their corporate identity.
 
