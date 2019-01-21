@@ -6,7 +6,7 @@ As soon as you are familiar with everything on this page, you might want to chec
 All xamoom API calls work the same way and also the urls to access entities are structured using the same logic.
 API-ENDPOINT-URL followed by the model you want to access. After that follows either a valid entity id and/or query paramters.
 
-The API endpoint for all API calls is **https://xamoom-217413.appspot.com/consumer/**
+The API endpoint for all API calls is **https://api.xamoom.net/consumer/**
 
 ## Example
 Getting a content entity by id
