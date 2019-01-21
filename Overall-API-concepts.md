@@ -11,7 +11,7 @@ The API endpoint for all API calls is **https://api.xamoom.net/consumer/**
 ## Example
 Getting a content entity by id
 
-`GET https://xamoom-217413.appspot.com/consumer/contents?id=A-VALID-CONTENT-ID&lang=de`
+`GET https://api.xamoom.net/consumer/contents?id=A-VALID-CONTENT-ID&lang=de`
 
  * API-ENDPOINT-URL -> https://xamoom-217413.appspot.com/consumer/
  * followed by Model -> contents
@@ -21,7 +21,7 @@ Getting a content entity by id
 All API calls require a valid API key bound to an active system. The API key has to be sent in **Apikey** HTTP Header of each and every request.
 
 ## Example (cUrl)
-`curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://xamoom-217413.appspot.com/consumer/contents?id=A-VALID-CONTENT-ID&lang=de"`
+`curl -X GET -H "Content-Type: application/json" -H "Apikey:YOUR-API-KEY" "https://api.xamoom.net/consumer/contents?id=A-VALID-CONTENT-ID&lang=de"`
 
 # <a name="mandatory"></a>Mandatory API mechanisms
 No matter what you are building there are two mechanisms that **YOU HAVE TO** implement in order to use our API.
