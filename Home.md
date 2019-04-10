@@ -1,5 +1,3 @@
-![xamoom logo](https://storage.googleapis.com/xamoom-files/cb9dcdd940f44b53baf5c27f331c4079.png)
-
 # Welcome developers!
 This is the right place to start for every developer, who want's to make use of xamoom's powerful service infrastructure in their own apps, websites, Skills for Amazon Alexa or anything else you can think of. 
 If you do not know what xamoom is take a look at our [website](https://xamoom.com) to inform yourself about it or [contact us](mailto:support@xamoom.com) for further assistance.
