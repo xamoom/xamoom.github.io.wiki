@@ -14,8 +14,10 @@ Contentblocks are devlivered in **included** with the same ids as in **relations
 * **language** - (String) Language of this content
 * **languages** - (Array<String>) List of languages this content is available in
 * **display-name** - (String) Localized title of this content
+* **name** - (String) internal not localized name of this content
 * **description** - (String) Localized description (excerpt) of this content
 * **cover-image-url** - (String, optional) Url of the content's cover image
+* **cover-image-copyright** - (String) Copyright of the cover image
 * **category** - (Int, optional) category of this content. (see -> [Supported Categories](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Categories))
 * **tags** - (Array<String>, optional) List of this content's tags
 * **custom-meta** - (Array<KeyValuePair>, optional) A language-independent list of Key-Value-Pairs with customer specific information about this object.
