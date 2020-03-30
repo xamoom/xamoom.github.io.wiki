@@ -19,6 +19,7 @@ Even though Contentblocks have an idea they can not be retrieved by id or any ot
 * **soundcloud-url** - (String) Url of the soundcloud page that should be used to show a soundcloud player here. Only relevant for block type 7.
 * **link-type** - (Int) Defines which kind of link this link block contains. Only relevant for block type 4. (see -> [Link Types](#link_types))
 * **link-url** - (String) Url of this link block. Only relevant for block type 3 and 4.
+* **content-id** - (String) Content ID of the referenced content
 * **download-type** - (Int) Defines which kind of file this download block contains. Only relevant for block type 8. (see -> [Download Types](#download_types))
 * **spot-map-tags** - (Array<String>) Tags used to query for the spots that should be shown on this map. Only relevant for block type 9.
 * **content-list-tags** - (Array<String>) Tags used to query for the content items that should be shown here as a list. Only relevant for block type 11.
@@ -56,6 +57,12 @@ This content block also contains a title, which is used to describe this map, an
 You will never receive this kind of content block via this API. Instead you will any other content blocks of a referenced content item at this position. So just ignore it, you will simply get content blocks here like they were a part of this page.
 ### 11 - Content List
 This block is used to show a list of references to other content items. It works similar to the Spot Map block. It contains tags in the "content-list-tags" field, which you need to query for content (see -> [Content](https://github.com/xamoom/xamoom.github.io/wiki/Content)) and show them as a list at this position. It also contains a field "content-list-page-size", which defines the page size for your query and a flag "content-list-sort-asc", which indicates if it should be sorted ASC or DESC. This also means that you should let the user manually load the next page, using something like a "load more" button until the query has returned all results.
+### 12 - Gallery
+This block is used to show content blocks of a referenced content as horizontal scrolling list. It contains a content ID in the "content-id" field, which you need to query for content (see -> [Content](https://github.com/xamoom/xamoom.github.io/wiki/Content)) and show all the content blocks of this content item. You should only show image, video, audio and text blocks.
+### 13 - Event Content List
+COMING SOON!
+### 14 - GPX Track
+COMING SOON!
 
 ## <a name="link_types"></a>Link Types
 ### 0 - Facebook
