@@ -7,11 +7,14 @@ Settings entities contain all settings for this system. You can only get the Set
 * [Example Settings Response](#example)
 
 ## <a name="attributes"></a>Attributes
+* **languages** - (List, String) All available languages on this system.
 * **app-id-google-play** - (String, optional) The id of an App in Google Play Store associated with this System. Use this to show a link to the App.
 * **app-id-itunes** - (String, optional) The id of an App in App Store associated with this System. Use this to show a link to the App.
 * **google-tagmanager-id** - (String, optional) The Google Tag Manager id of associated with this System. Use this to integrate GTM in your frontend.
 * **is-social-sharing-active** - (Bool) Indicates if the Social Sharing feature is activated. If this is set to true, show a button to share this content via Social Networks and do not forget to check if this contet has a * * **social-sharing-url** specified, because if this is the case you have to share this url instead of the one of this content.
 * **is-cookie-warning-enabled** - (Bool) If this is set to true, show a valid cookie warning banner.
+* **is-language-switcher-enabled** - (Bool) If this is set to true, show a language switcher for the user.
+* **is-event-package-active** - (Bool) If this is set to true, show event package meta data if available.
 * **is-recommendations-active** - (Bool) Indicates if the Recommendations feature is activated. If this is true, query for recommendations (see -> [Content](https://github.com/xamoom/xamoom.github.io/wiki/Content)) and show them here.
 
 ## <a name="example"></a>Example Settings Response
