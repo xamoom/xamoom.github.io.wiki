@@ -14,7 +14,8 @@ System entities contain all information of the customer's system of the used API
 * **url** - (String) Url of the website of this System
 * **language** - (String) the default language of this System (see -> [Supported Languages](https://github.com/xamoom/xamoom.github.io/wiki/Supported-Languages))
 * **web-client-url** - (String, optional) The url of the mobile xamoom web client. Only available if it exists.
-* **is-demo** - (Bool, optionalwww.mywebsite.com) Indicates if this is a demo system or not.
+* **is-demo** - (Bool, optional, www.mywebsite.com) Indicates if this is a demo system or not.
+* **is-push-enabled** - (Bool) Indicates if this system has push enabled or not.
 
 ## <a name="relationships"></a>Relationships
 * **style** - ([Style](https://github.com/xamoom/xamoom.github.io/wiki/Style)) The realtionship to the styling information of this system.
