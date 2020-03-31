@@ -9,6 +9,8 @@ Contentblocks are devlivered in **included** with the same ids as in **relations
 * [Query Filters](#query_filters)
     * [Allowed Sort Expressions](#sort)
 * [Example Content Response](#example)
+* [Password Protected Content](#password_protection)
+* [Spot-Only Content](#spot_only)
 
 ## <a name="attributes"></a>Attributes
 * **language** - (String) Language of this content
@@ -136,3 +138,10 @@ Example: `../contents?recommend=true`
 	]
 }
 ```
+## <a name="password_protection"></a>Password Protected Content
+Pages in the xamoom CMS can be password protected. In that case, if a client tries to retrieve the content, either through ID or location identifier, the backend will respond with HTTP 401 and error code 92 in the response. In this case the client has to prompt the user for the password of this page and send the same request again, but also set the X-Password header using the given password. There is a brute force protection, which means that the server will block wrong password attempts after some attempts.
+
+## <a name="spot_only"></a>Spot-Only Content
+Pages in the xamoom CMS can be marked as "spot only". This means that pages like this can only be loaded using a location identifier, but not via ID. The backend will repsond with HTTP 404 and error code 93, if a content that is marked as "spot only" get's loaded via ID.
+
+CONTENT_IS_SPOT_ONLY_DETAIL = "This content is only available via a spot."
