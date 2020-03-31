@@ -143,5 +143,3 @@ Pages in the xamoom CMS can be password protected. In that case, if a client tri
 
 ## <a name="spot_only"></a>Spot-Only Content
 Pages in the xamoom CMS can be marked as "spot only". This means that pages like this can only be loaded using a location identifier, but not via ID. The backend will repsond with HTTP 404 and error code 93, if a content that is marked as "spot only" get's loaded via ID.
-
-CONTENT_IS_SPOT_ONLY_DETAIL = "This content is only available via a spot."
