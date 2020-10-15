@@ -105,7 +105,7 @@ Indicates that link points to an App in the Windows App Store. Style it accordin
 Indicates that link points to Instagram. Style it accordingly.
 ### 19 - SMS
 Indicates that link contains a sms link. Style it accordingly and try to use it to open a messaging app if possible (example: sms:12345).
-### 18 - WhatsApp
+### 20 - WhatsApp
 Indicates that link points to whatsapp. Style it accordingly.
 
 ## <a name="download_types"></a>Download Types
