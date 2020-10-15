@@ -62,7 +62,7 @@ This block is used to show content blocks of a referenced content as horizontal 
 ### 13 - Event Content List
 COMING SOON!
 ### 14 - GPX Track
-COMING SOON!
+This block is used to show a map with a gpx or geojson track embedded inside. It also contains the spotmap functionality as described above.  
 
 ## <a name="link_types"></a>Link Types
 ### 0 - Facebook
@@ -103,6 +103,10 @@ Indicates that link points to an App in the Android Google Play Store. Style it 
 Indicates that link points to an App in the Windows App Store. Style it accordingly.
 ### 18 - Instagram
 Indicates that link points to Instagram. Style it accordingly.
+### 19 - SMS
+Indicates that link contains a sms link. Style it accordingly and try to use it to open a messaging app if possible (example: sms:12345).
+### 18 - WhatsApp
+Indicates that link points to whatsapp. Style it accordingly.
 
 ## <a name="download_types"></a>Download Types
 ### 0 - VCF
