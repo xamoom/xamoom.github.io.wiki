@@ -16,6 +16,8 @@ Settings entities contain all settings for this system. You can only get the Set
 * **is-language-switcher-enabled** - (Bool) If this is set to true, show a language switcher for the user.
 * **is-event-package-active** - (Bool) If this is set to true, show event package meta data if available.
 * **is-recommendations-active** - (Bool) Indicates if the Recommendations feature is activated. If this is true, query for recommendations (see -> [Content](https://github.com/xamoom/xamoom.github.io/wiki/Content)) and show them here.
+* **is-forms-active** - (Bool) If this is set to true, show elevation graph.
+* **forms-base-url** - (String) URL host for contentblock 15.
 
 ## <a name="example"></a>Example Settings Response
 ```json
