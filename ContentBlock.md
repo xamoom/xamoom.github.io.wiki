@@ -29,7 +29,8 @@ Even though Contentblocks have an idea they can not be retrieved by id or any ot
 * **video-url** - (String) Url of the video to show here. Only relevant for block type 2.
 * **should-show-content-on-spotmap** - (Bool) Specifies if the spot map should show links to the content attached to each spot on the map. Only relevant for block type 9.
 * **alt-text** - (String) Alt-Text for images. Only relevant for block type 3.
-* **copyright-text** - (String) Copyright text for images. Only relevant for block type 3.
+* **copyright** - (String) Copyright text for images. Only relevant for block type 3.
+* **show-elevation** - (Bool) If true, the elevation graph will be displayed in this contentblock. Only relevant for block type 14.
 
 ## <a name="block_types"></a>Block Types
 ### 0 - Text
