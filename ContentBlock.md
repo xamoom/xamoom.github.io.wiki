@@ -11,7 +11,7 @@ Even though Contentblocks have an idea they can not be retrieved by id or any ot
 
 ## <a name="attributes"></a>Attributes
 * **block-type** - (Int) Specifies which type of content this block contains. (see -> [Block Types](#block_types))
-* **public** - (Bool) If false, this contentblock should be ignored on not mobile platforms.
+* **is-public** - (Bool) If false, this contentblock should be ignored on not mobile platforms.
 * **title** - (String) Localized title of this content block. Relevant for all block types except for 6. On block type 3 (image) this should be used as image caption.
 * **text** - (String) Localized text of this content block. Only relevant for block type 0.
 * **artists** - (String) Localized artist string of this content block. Only relevant for block type 1.
