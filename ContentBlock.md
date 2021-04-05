@@ -60,10 +60,10 @@ You will never receive this kind of content block via this API. Instead you will
 This block is used to show a list of references to other content items. It works similar to the Spot Map block. It contains tags in the "content-list-tags" field, which you need to query for content (see -> [Content](https://github.com/xamoom/xamoom.github.io/wiki/Content)) and show them as a list at this position. It also contains a field "content-list-page-size", which defines the page size for your query and a flag "content-list-sort-asc", which indicates if it should be sorted ASC or DESC. This also means that you should let the user manually load the next page, using something like a "load more" button until the query has returned all results.
 ### 12 - Gallery
 This block is used to show content blocks of a referenced content as horizontal scrolling list. It contains a content ID in the "content-id" field, which you need to query for content (see -> [Content](https://github.com/xamoom/xamoom.github.io/wiki/Content)) and show all the content blocks of this content item. You should only show image, video, audio and text blocks.
-### 13 - Event Content List
-COMING SOON!
 ### 14 - GPX Track
-This block is used to show a map with a gpx or geojson track embedded inside. It also contains the spotmap functionality as described above.  
+This block is used to show a map with a gpx or geojson track embedded inside. It also contains the spotmap functionality as described above and two more fields: string "file-id", where you can find the coordinates of the track, and boolean "show-elevation". If "show-elevation" is true, an elevation graph will be displayed below the map.
+### 15 - Form
+This block is used to show the forms. The form will be displayed only if the Settings param "is-forms-active" is true. Forms are presented as Webview and its URL looks like this: ${host}/gfembed/?f=${form-id}. ${host} could be obtained from Settings variable named "forms-base-url" and ${form-id} could be found in contentblock param "text". For now, for the SDK users, it is necessary to manually put new String param "forms-base-url" and boolean "is-form-active" to Android Shared Preferences(can be obtained from Settings) and SDK will use these params. Also this block put a new boolean variable to Android Shared Preferences named "reload_content_from_sdk" with value false. It is needed in order to say the app that page should not be reloaded. Should be handled by SDK users.
 
 ## <a name="link_types"></a>Link Types
 ### 0 - Facebook
